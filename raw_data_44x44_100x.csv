@@ -1,0 +1,1801 @@
+Skenario,Pasukan,Algoritma,Iterasi Ke-,Jarak Rute (Cost),Node Dicek,Waktu (ms)
+Open Map,Barbarian,Dijkstra,1,184.802,4930,182.485
+Open Map,Barbarian,Dijkstra,2,184.802,4930,214.562
+Open Map,Barbarian,Dijkstra,3,184.802,4930,202.373
+Open Map,Barbarian,Dijkstra,4,184.802,4930,255.411
+Open Map,Barbarian,Dijkstra,5,184.802,4930,214.375
+Open Map,Barbarian,Dijkstra,6,184.802,4930,179.718
+Open Map,Barbarian,Dijkstra,7,184.802,4930,147.682
+Open Map,Barbarian,Dijkstra,8,184.802,4930,148.379
+Open Map,Barbarian,Dijkstra,9,184.802,4930,137.706
+Open Map,Barbarian,Dijkstra,10,184.802,4930,163.327
+Open Map,Barbarian,Dijkstra,11,184.802,4930,237.503
+Open Map,Barbarian,Dijkstra,12,184.802,4930,290.885
+Open Map,Barbarian,Dijkstra,13,184.802,4930,159.802
+Open Map,Barbarian,Dijkstra,14,184.802,4930,154.319
+Open Map,Barbarian,Dijkstra,15,184.802,4930,166.791
+Open Map,Barbarian,Dijkstra,16,184.802,4930,155.692
+Open Map,Barbarian,Dijkstra,17,184.802,4930,152.606
+Open Map,Barbarian,Dijkstra,18,184.802,4930,140.047
+Open Map,Barbarian,Dijkstra,19,184.802,4930,146.595
+Open Map,Barbarian,Dijkstra,20,184.802,4930,161.997
+Open Map,Barbarian,Dijkstra,21,184.802,4930,157.469
+Open Map,Barbarian,Dijkstra,22,184.802,4930,159.123
+Open Map,Barbarian,Dijkstra,23,184.802,4930,139.957
+Open Map,Barbarian,Dijkstra,24,184.802,4930,146.472
+Open Map,Barbarian,Dijkstra,25,184.802,4930,157.903
+Open Map,Barbarian,Dijkstra,26,184.802,4930,217.235
+Open Map,Barbarian,Dijkstra,27,184.802,4930,271.528
+Open Map,Barbarian,Dijkstra,28,184.802,4930,161.198
+Open Map,Barbarian,Dijkstra,29,184.802,4930,166.467
+Open Map,Barbarian,Dijkstra,30,184.802,4930,179.105
+Open Map,Barbarian,Dijkstra,31,184.802,4930,187.336
+Open Map,Barbarian,Dijkstra,32,184.802,4930,181.741
+Open Map,Barbarian,Dijkstra,33,184.802,4930,166.709
+Open Map,Barbarian,Dijkstra,34,184.802,4930,183.928
+Open Map,Barbarian,Dijkstra,35,184.802,4930,163.512
+Open Map,Barbarian,Dijkstra,36,184.802,4930,154.019
+Open Map,Barbarian,Dijkstra,37,184.802,4930,160.808
+Open Map,Barbarian,Dijkstra,38,184.802,4930,174.592
+Open Map,Barbarian,Dijkstra,39,184.802,4930,165.438
+Open Map,Barbarian,Dijkstra,40,184.802,4930,159.589
+Open Map,Barbarian,Dijkstra,41,184.802,4930,174.905
+Open Map,Barbarian,Dijkstra,42,184.802,4930,171.89
+Open Map,Barbarian,Dijkstra,43,184.802,4930,137.173
+Open Map,Barbarian,Dijkstra,44,184.802,4930,145.45
+Open Map,Barbarian,Dijkstra,45,184.802,4930,135.398
+Open Map,Barbarian,Dijkstra,46,184.802,4930,135.311
+Open Map,Barbarian,Dijkstra,47,184.802,4930,143.525
+Open Map,Barbarian,Dijkstra,48,184.802,4930,142.311
+Open Map,Barbarian,Dijkstra,49,184.802,4930,135.855
+Open Map,Barbarian,Dijkstra,50,184.802,4930,134.971
+Open Map,Barbarian,Dijkstra,51,184.802,4930,138.145
+Open Map,Barbarian,Dijkstra,52,184.802,4930,140.709
+Open Map,Barbarian,Dijkstra,53,184.802,4930,136.419
+Open Map,Barbarian,Dijkstra,54,184.802,4930,139.804
+Open Map,Barbarian,Dijkstra,55,184.802,4930,139.828
+Open Map,Barbarian,Dijkstra,56,184.802,4930,136.285
+Open Map,Barbarian,Dijkstra,57,184.802,4930,135.78
+Open Map,Barbarian,Dijkstra,58,184.802,4930,140.749
+Open Map,Barbarian,Dijkstra,59,184.802,4930,140.825
+Open Map,Barbarian,Dijkstra,60,184.802,4930,150.323
+Open Map,Barbarian,Dijkstra,61,184.802,4930,140.054
+Open Map,Barbarian,Dijkstra,62,184.802,4930,146.994
+Open Map,Barbarian,Dijkstra,63,184.802,4930,144.997
+Open Map,Barbarian,Dijkstra,64,184.802,4930,138.759
+Open Map,Barbarian,Dijkstra,65,184.802,4930,145.416
+Open Map,Barbarian,Dijkstra,66,184.802,4930,142.95
+Open Map,Barbarian,Dijkstra,67,184.802,4930,148.606
+Open Map,Barbarian,Dijkstra,68,184.802,4930,168.394
+Open Map,Barbarian,Dijkstra,69,184.802,4930,141.863
+Open Map,Barbarian,Dijkstra,70,184.802,4930,144.42
+Open Map,Barbarian,Dijkstra,71,184.802,4930,141.396
+Open Map,Barbarian,Dijkstra,72,184.802,4930,156.144
+Open Map,Barbarian,Dijkstra,73,184.802,4930,152.193
+Open Map,Barbarian,Dijkstra,74,184.802,4930,150.179
+Open Map,Barbarian,Dijkstra,75,184.802,4930,147.277
+Open Map,Barbarian,Dijkstra,76,184.802,4930,141.205
+Open Map,Barbarian,Dijkstra,77,184.802,4930,148.832
+Open Map,Barbarian,Dijkstra,78,184.802,4930,146.078
+Open Map,Barbarian,Dijkstra,79,184.802,4930,137.185
+Open Map,Barbarian,Dijkstra,80,184.802,4930,134.72
+Open Map,Barbarian,Dijkstra,81,184.802,4930,167.045
+Open Map,Barbarian,Dijkstra,82,184.802,4930,136.571
+Open Map,Barbarian,Dijkstra,83,184.802,4930,134.724
+Open Map,Barbarian,Dijkstra,84,184.802,4930,137.188
+Open Map,Barbarian,Dijkstra,85,184.802,4930,136.863
+Open Map,Barbarian,Dijkstra,86,184.802,4930,133.334
+Open Map,Barbarian,Dijkstra,87,184.802,4930,134.11
+Open Map,Barbarian,Dijkstra,88,184.802,4930,133.055
+Open Map,Barbarian,Dijkstra,89,184.802,4930,147.198
+Open Map,Barbarian,Dijkstra,90,184.802,4930,137.504
+Open Map,Barbarian,Dijkstra,91,184.802,4930,135.173
+Open Map,Barbarian,Dijkstra,92,184.802,4930,144.477
+Open Map,Barbarian,Dijkstra,93,184.802,4930,294.494
+Open Map,Barbarian,Dijkstra,94,184.802,4930,199.766
+Open Map,Barbarian,Dijkstra,95,184.802,4930,163.443
+Open Map,Barbarian,Dijkstra,96,184.802,4930,178.365
+Open Map,Barbarian,Dijkstra,97,184.802,4930,160.674
+Open Map,Barbarian,Dijkstra,98,184.802,4930,164.809
+Open Map,Barbarian,Dijkstra,99,184.802,4930,147.435
+Open Map,Barbarian,Dijkstra,100,184.802,4930,144.013
+Open Map,Barbarian,A*,1,184.80200000000002,590,78.595
+Open Map,Barbarian,A*,2,184.80200000000002,590,68.985
+Open Map,Barbarian,A*,3,184.80200000000002,590,66.003
+Open Map,Barbarian,A*,4,184.80200000000002,590,63.6
+Open Map,Barbarian,A*,5,184.80200000000002,590,70.348
+Open Map,Barbarian,A*,6,184.80200000000002,590,61.785
+Open Map,Barbarian,A*,7,184.80200000000002,590,64.846
+Open Map,Barbarian,A*,8,184.80200000000002,590,75.912
+Open Map,Barbarian,A*,9,184.80200000000002,590,69.461
+Open Map,Barbarian,A*,10,184.80200000000002,590,66.431
+Open Map,Barbarian,A*,11,184.80200000000002,590,68.947
+Open Map,Barbarian,A*,12,184.80200000000002,590,64.98
+Open Map,Barbarian,A*,13,184.80200000000002,590,71.239
+Open Map,Barbarian,A*,14,184.80200000000002,590,70.977
+Open Map,Barbarian,A*,15,184.80200000000002,590,73.221
+Open Map,Barbarian,A*,16,184.80200000000002,590,69.342
+Open Map,Barbarian,A*,17,184.80200000000002,590,67.503
+Open Map,Barbarian,A*,18,184.80200000000002,590,69.133
+Open Map,Barbarian,A*,19,184.80200000000002,590,86.919
+Open Map,Barbarian,A*,20,184.80200000000002,590,77.282
+Open Map,Barbarian,A*,21,184.80200000000002,590,69.74
+Open Map,Barbarian,A*,22,184.80200000000002,590,74.133
+Open Map,Barbarian,A*,23,184.80200000000002,590,66.051
+Open Map,Barbarian,A*,24,184.80200000000002,590,66.273
+Open Map,Barbarian,A*,25,184.80200000000002,590,66.804
+Open Map,Barbarian,A*,26,184.80200000000002,590,75.223
+Open Map,Barbarian,A*,27,184.80200000000002,590,64.161
+Open Map,Barbarian,A*,28,184.80200000000002,590,62.614
+Open Map,Barbarian,A*,29,184.80200000000002,590,67.21
+Open Map,Barbarian,A*,30,184.80200000000002,590,71.04
+Open Map,Barbarian,A*,31,184.80200000000002,590,64.351
+Open Map,Barbarian,A*,32,184.80200000000002,590,66.33
+Open Map,Barbarian,A*,33,184.80200000000002,590,63.72
+Open Map,Barbarian,A*,34,184.80200000000002,590,65.169
+Open Map,Barbarian,A*,35,184.80200000000002,590,77.941
+Open Map,Barbarian,A*,36,184.80200000000002,590,78.94
+Open Map,Barbarian,A*,37,184.80200000000002,590,74.48
+Open Map,Barbarian,A*,38,184.80200000000002,590,71.998
+Open Map,Barbarian,A*,39,184.80200000000002,590,78.918
+Open Map,Barbarian,A*,40,184.80200000000002,590,80.446
+Open Map,Barbarian,A*,41,184.80200000000002,590,64.377
+Open Map,Barbarian,A*,42,184.80200000000002,590,67.69
+Open Map,Barbarian,A*,43,184.80200000000002,590,64.802
+Open Map,Barbarian,A*,44,184.80200000000002,590,59.791
+Open Map,Barbarian,A*,45,184.80200000000002,590,64.516
+Open Map,Barbarian,A*,46,184.80200000000002,590,64.548
+Open Map,Barbarian,A*,47,184.80200000000002,590,83.119
+Open Map,Barbarian,A*,48,184.80200000000002,590,62.261
+Open Map,Barbarian,A*,49,184.80200000000002,590,64.067
+Open Map,Barbarian,A*,50,184.80200000000002,590,66.385
+Open Map,Barbarian,A*,51,184.80200000000002,590,68.827
+Open Map,Barbarian,A*,52,184.80200000000002,590,67.195
+Open Map,Barbarian,A*,53,184.80200000000002,590,69.078
+Open Map,Barbarian,A*,54,184.80200000000002,590,62.414
+Open Map,Barbarian,A*,55,184.80200000000002,590,58.845
+Open Map,Barbarian,A*,56,184.80200000000002,590,60.868
+Open Map,Barbarian,A*,57,184.80200000000002,590,62.709
+Open Map,Barbarian,A*,58,184.80200000000002,590,76.742
+Open Map,Barbarian,A*,59,184.80200000000002,590,64.19
+Open Map,Barbarian,A*,60,184.80200000000002,590,61.34
+Open Map,Barbarian,A*,61,184.80200000000002,590,72.074
+Open Map,Barbarian,A*,62,184.80200000000002,590,69.282
+Open Map,Barbarian,A*,63,184.80200000000002,590,63.698
+Open Map,Barbarian,A*,64,184.80200000000002,590,63.917
+Open Map,Barbarian,A*,65,184.80200000000002,590,63.595
+Open Map,Barbarian,A*,66,184.80200000000002,590,66.513
+Open Map,Barbarian,A*,67,184.80200000000002,590,67.798
+Open Map,Barbarian,A*,68,184.80200000000002,590,76.279
+Open Map,Barbarian,A*,69,184.80200000000002,590,63.713
+Open Map,Barbarian,A*,70,184.80200000000002,590,60.304
+Open Map,Barbarian,A*,71,184.80200000000002,590,155.431
+Open Map,Barbarian,A*,72,184.80200000000002,590,66.989
+Open Map,Barbarian,A*,73,184.80200000000002,590,61.656
+Open Map,Barbarian,A*,74,184.80200000000002,590,59.564
+Open Map,Barbarian,A*,75,184.80200000000002,590,62.04
+Open Map,Barbarian,A*,76,184.80200000000002,590,60.745
+Open Map,Barbarian,A*,77,184.80200000000002,590,60.098
+Open Map,Barbarian,A*,78,184.80200000000002,590,61.68
+Open Map,Barbarian,A*,79,184.80200000000002,590,64.605
+Open Map,Barbarian,A*,80,184.80200000000002,590,62.208
+Open Map,Barbarian,A*,81,184.80200000000002,590,66.254
+Open Map,Barbarian,A*,82,184.80200000000002,590,62.92
+Open Map,Barbarian,A*,83,184.80200000000002,590,66.341
+Open Map,Barbarian,A*,84,184.80200000000002,590,68.381
+Open Map,Barbarian,A*,85,184.80200000000002,590,74.145
+Open Map,Barbarian,A*,86,184.80200000000002,590,72.223
+Open Map,Barbarian,A*,87,184.80200000000002,590,73.791
+Open Map,Barbarian,A*,88,184.80200000000002,590,72.67
+Open Map,Barbarian,A*,89,184.80200000000002,590,68.625
+Open Map,Barbarian,A*,90,184.80200000000002,590,67.533
+Open Map,Barbarian,A*,91,184.80200000000002,590,68.999
+Open Map,Barbarian,A*,92,184.80200000000002,590,72.322
+Open Map,Barbarian,A*,93,184.80200000000002,590,65.303
+Open Map,Barbarian,A*,94,184.80200000000002,590,60.538
+Open Map,Barbarian,A*,95,184.80200000000002,590,59.938
+Open Map,Barbarian,A*,96,184.80200000000002,590,71.653
+Open Map,Barbarian,A*,97,184.80200000000002,590,77.257
+Open Map,Barbarian,A*,98,184.80200000000002,590,72.928
+Open Map,Barbarian,A*,99,184.80200000000002,590,60.186
+Open Map,Barbarian,A*,100,184.80200000000002,590,66.836
+Open Map,Giant,Dijkstra,1,255.97400000000002,8949,290.554
+Open Map,Giant,Dijkstra,2,255.97400000000002,8949,278.835
+Open Map,Giant,Dijkstra,3,255.97400000000002,8949,252.165
+Open Map,Giant,Dijkstra,4,255.97400000000002,8949,286.581
+Open Map,Giant,Dijkstra,5,255.97400000000002,8949,276.14
+Open Map,Giant,Dijkstra,6,255.97400000000002,8949,277.95
+Open Map,Giant,Dijkstra,7,255.97400000000002,8949,261.909
+Open Map,Giant,Dijkstra,8,255.97400000000002,8949,254.336
+Open Map,Giant,Dijkstra,9,255.97400000000002,8949,280.646
+Open Map,Giant,Dijkstra,10,255.97400000000002,8949,246.355
+Open Map,Giant,Dijkstra,11,255.97400000000002,8949,258.55
+Open Map,Giant,Dijkstra,12,255.97400000000002,8949,254.256
+Open Map,Giant,Dijkstra,13,255.97400000000002,8949,241.093
+Open Map,Giant,Dijkstra,14,255.97400000000002,8949,242.37
+Open Map,Giant,Dijkstra,15,255.97400000000002,8949,295.374
+Open Map,Giant,Dijkstra,16,255.97400000000002,8949,291.923
+Open Map,Giant,Dijkstra,17,255.97400000000002,8949,290.267
+Open Map,Giant,Dijkstra,18,255.97400000000002,8949,325.961
+Open Map,Giant,Dijkstra,19,255.97400000000002,8949,372.827
+Open Map,Giant,Dijkstra,20,255.97400000000002,8949,338.606
+Open Map,Giant,Dijkstra,21,255.97400000000002,8949,237.001
+Open Map,Giant,Dijkstra,22,255.97400000000002,8949,239.108
+Open Map,Giant,Dijkstra,23,255.97400000000002,8949,257.213
+Open Map,Giant,Dijkstra,24,255.97400000000002,8949,316.944
+Open Map,Giant,Dijkstra,25,255.97400000000002,8949,281.242
+Open Map,Giant,Dijkstra,26,255.97400000000002,8949,270.149
+Open Map,Giant,Dijkstra,27,255.97400000000002,8949,336.752
+Open Map,Giant,Dijkstra,28,255.97400000000002,8949,281.476
+Open Map,Giant,Dijkstra,29,255.97400000000002,8949,253.086
+Open Map,Giant,Dijkstra,30,255.97400000000002,8949,296.268
+Open Map,Giant,Dijkstra,31,255.97400000000002,8949,266.09
+Open Map,Giant,Dijkstra,32,255.97400000000002,8949,255.866
+Open Map,Giant,Dijkstra,33,255.97400000000002,8949,249.116
+Open Map,Giant,Dijkstra,34,255.97400000000002,8949,233.898
+Open Map,Giant,Dijkstra,35,255.97400000000002,8949,251.24
+Open Map,Giant,Dijkstra,36,255.97400000000002,8949,238.348
+Open Map,Giant,Dijkstra,37,255.97400000000002,8949,292.215
+Open Map,Giant,Dijkstra,38,255.97400000000002,8949,280.64
+Open Map,Giant,Dijkstra,39,255.97400000000002,8949,241.111
+Open Map,Giant,Dijkstra,40,255.97400000000002,8949,257.072
+Open Map,Giant,Dijkstra,41,255.97400000000002,8949,305.886
+Open Map,Giant,Dijkstra,42,255.97400000000002,8949,239.096
+Open Map,Giant,Dijkstra,43,255.97400000000002,8949,247.557
+Open Map,Giant,Dijkstra,44,255.97400000000002,8949,242.406
+Open Map,Giant,Dijkstra,45,255.97400000000002,8949,266.476
+Open Map,Giant,Dijkstra,46,255.97400000000002,8949,257.096
+Open Map,Giant,Dijkstra,47,255.97400000000002,8949,395.374
+Open Map,Giant,Dijkstra,48,255.97400000000002,8949,320.546
+Open Map,Giant,Dijkstra,49,255.97400000000002,8949,265.661
+Open Map,Giant,Dijkstra,50,255.97400000000002,8949,237.599
+Open Map,Giant,Dijkstra,51,255.97400000000002,8949,248.257
+Open Map,Giant,Dijkstra,52,255.97400000000002,8949,273.193
+Open Map,Giant,Dijkstra,53,255.97400000000002,8949,246.783
+Open Map,Giant,Dijkstra,54,255.97400000000002,8949,284.071
+Open Map,Giant,Dijkstra,55,255.97400000000002,8949,285.629
+Open Map,Giant,Dijkstra,56,255.97400000000002,8949,247.669
+Open Map,Giant,Dijkstra,57,255.97400000000002,8949,243.016
+Open Map,Giant,Dijkstra,58,255.97400000000002,8949,248.946
+Open Map,Giant,Dijkstra,59,255.97400000000002,8949,249.838
+Open Map,Giant,Dijkstra,60,255.97400000000002,8949,260.055
+Open Map,Giant,Dijkstra,61,255.97400000000002,8949,251.49
+Open Map,Giant,Dijkstra,62,255.97400000000002,8949,246.721
+Open Map,Giant,Dijkstra,63,255.97400000000002,8949,247.998
+Open Map,Giant,Dijkstra,64,255.97400000000002,8949,281.221
+Open Map,Giant,Dijkstra,65,255.97400000000002,8949,237.014
+Open Map,Giant,Dijkstra,66,255.97400000000002,8949,247.255
+Open Map,Giant,Dijkstra,67,255.97400000000002,8949,262.073
+Open Map,Giant,Dijkstra,68,255.97400000000002,8949,265.866
+Open Map,Giant,Dijkstra,69,255.97400000000002,8949,259.899
+Open Map,Giant,Dijkstra,70,255.97400000000002,8949,257.057
+Open Map,Giant,Dijkstra,71,255.97400000000002,8949,255.603
+Open Map,Giant,Dijkstra,72,255.97400000000002,8949,257.875
+Open Map,Giant,Dijkstra,73,255.97400000000002,8949,283.625
+Open Map,Giant,Dijkstra,74,255.97400000000002,8949,267.016
+Open Map,Giant,Dijkstra,75,255.97400000000002,8949,247.154
+Open Map,Giant,Dijkstra,76,255.97400000000002,8949,338.196
+Open Map,Giant,Dijkstra,77,255.97400000000002,8949,237.845
+Open Map,Giant,Dijkstra,78,255.97400000000002,8949,234.065
+Open Map,Giant,Dijkstra,79,255.97400000000002,8949,257.403
+Open Map,Giant,Dijkstra,80,255.97400000000002,8949,254.779
+Open Map,Giant,Dijkstra,81,255.97400000000002,8949,267.261
+Open Map,Giant,Dijkstra,82,255.97400000000002,8949,270.559
+Open Map,Giant,Dijkstra,83,255.97400000000002,8949,251.29
+Open Map,Giant,Dijkstra,84,255.97400000000002,8949,289.692
+Open Map,Giant,Dijkstra,85,255.97400000000002,8949,248.887
+Open Map,Giant,Dijkstra,86,255.97400000000002,8949,236.107
+Open Map,Giant,Dijkstra,87,255.97400000000002,8949,268.291
+Open Map,Giant,Dijkstra,88,255.97400000000002,8949,242.68
+Open Map,Giant,Dijkstra,89,255.97400000000002,8949,264.104
+Open Map,Giant,Dijkstra,90,255.97400000000002,8949,238.048
+Open Map,Giant,Dijkstra,91,255.97400000000002,8949,241.669
+Open Map,Giant,Dijkstra,92,255.97400000000002,8949,263.735
+Open Map,Giant,Dijkstra,93,255.97400000000002,8949,249.743
+Open Map,Giant,Dijkstra,94,255.97400000000002,8949,229.34
+Open Map,Giant,Dijkstra,95,255.97400000000002,8949,244.653
+Open Map,Giant,Dijkstra,96,255.97400000000002,8949,243.974
+Open Map,Giant,Dijkstra,97,255.97400000000002,8949,248.753
+Open Map,Giant,Dijkstra,98,255.97400000000002,8949,246.75
+Open Map,Giant,Dijkstra,99,255.97400000000002,8949,249.598
+Open Map,Giant,Dijkstra,100,255.97400000000002,8949,279.419
+Open Map,Giant,A*,1,255.97400000000002,449,93.191
+Open Map,Giant,A*,2,255.97400000000002,449,92.988
+Open Map,Giant,A*,3,255.97400000000002,449,78.334
+Open Map,Giant,A*,4,255.97400000000002,449,76.929
+Open Map,Giant,A*,5,255.97400000000002,449,77.072
+Open Map,Giant,A*,6,255.97400000000002,449,88.982
+Open Map,Giant,A*,7,255.97400000000002,449,142.917
+Open Map,Giant,A*,8,255.97400000000002,449,87.424
+Open Map,Giant,A*,9,255.97400000000002,449,90.213
+Open Map,Giant,A*,10,255.97400000000002,449,88.304
+Open Map,Giant,A*,11,255.97400000000002,449,82.482
+Open Map,Giant,A*,12,255.97400000000002,449,84.45
+Open Map,Giant,A*,13,255.97400000000002,449,81.077
+Open Map,Giant,A*,14,255.97400000000002,449,78.636
+Open Map,Giant,A*,15,255.97400000000002,449,81.612
+Open Map,Giant,A*,16,255.97400000000002,449,81.386
+Open Map,Giant,A*,17,255.97400000000002,449,75.474
+Open Map,Giant,A*,18,255.97400000000002,449,78.663
+Open Map,Giant,A*,19,255.97400000000002,449,102.316
+Open Map,Giant,A*,20,255.97400000000002,449,147.758
+Open Map,Giant,A*,21,255.97400000000002,449,121.243
+Open Map,Giant,A*,22,255.97400000000002,449,98.515
+Open Map,Giant,A*,23,255.97400000000002,449,84.19
+Open Map,Giant,A*,24,255.97400000000002,449,79.668
+Open Map,Giant,A*,25,255.97400000000002,449,86.069
+Open Map,Giant,A*,26,255.97400000000002,449,168.531
+Open Map,Giant,A*,27,255.97400000000002,449,172.026
+Open Map,Giant,A*,28,255.97400000000002,449,86.873
+Open Map,Giant,A*,29,255.97400000000002,449,89.022
+Open Map,Giant,A*,30,255.97400000000002,449,86.344
+Open Map,Giant,A*,31,255.97400000000002,449,83.05
+Open Map,Giant,A*,32,255.97400000000002,449,82.671
+Open Map,Giant,A*,33,255.97400000000002,449,83.235
+Open Map,Giant,A*,34,255.97400000000002,449,78.299
+Open Map,Giant,A*,35,255.97400000000002,449,125.352
+Open Map,Giant,A*,36,255.97400000000002,449,240.53
+Open Map,Giant,A*,37,255.97400000000002,449,104.962
+Open Map,Giant,A*,38,255.97400000000002,449,85.89
+Open Map,Giant,A*,39,255.97400000000002,449,89.619
+Open Map,Giant,A*,40,255.97400000000002,449,89.408
+Open Map,Giant,A*,41,255.97400000000002,449,90.005
+Open Map,Giant,A*,42,255.97400000000002,449,102.076
+Open Map,Giant,A*,43,255.97400000000002,449,115.032
+Open Map,Giant,A*,44,255.97400000000002,449,85.844
+Open Map,Giant,A*,45,255.97400000000002,449,82.438
+Open Map,Giant,A*,46,255.97400000000002,449,79.454
+Open Map,Giant,A*,47,255.97400000000002,449,97.814
+Open Map,Giant,A*,48,255.97400000000002,449,99.039
+Open Map,Giant,A*,49,255.97400000000002,449,90.54
+Open Map,Giant,A*,50,255.97400000000002,449,89.499
+Open Map,Giant,A*,51,255.97400000000002,449,86.816
+Open Map,Giant,A*,52,255.97400000000002,449,84.156
+Open Map,Giant,A*,53,255.97400000000002,449,87.058
+Open Map,Giant,A*,54,255.97400000000002,449,85.977
+Open Map,Giant,A*,55,255.97400000000002,449,78.432
+Open Map,Giant,A*,56,255.97400000000002,449,79.242
+Open Map,Giant,A*,57,255.97400000000002,449,84.24
+Open Map,Giant,A*,58,255.97400000000002,449,88.002
+Open Map,Giant,A*,59,255.97400000000002,449,87.31
+Open Map,Giant,A*,60,255.97400000000002,449,81.755
+Open Map,Giant,A*,61,255.97400000000002,449,86.754
+Open Map,Giant,A*,62,255.97400000000002,449,82.143
+Open Map,Giant,A*,63,255.97400000000002,449,80.026
+Open Map,Giant,A*,64,255.97400000000002,449,90.296
+Open Map,Giant,A*,65,255.97400000000002,449,92.778
+Open Map,Giant,A*,66,255.97400000000002,449,90.867
+Open Map,Giant,A*,67,255.97400000000002,449,81.094
+Open Map,Giant,A*,68,255.97400000000002,449,81.443
+Open Map,Giant,A*,69,255.97400000000002,449,84.107
+Open Map,Giant,A*,70,255.97400000000002,449,93.354
+Open Map,Giant,A*,71,255.97400000000002,449,89.037
+Open Map,Giant,A*,72,255.97400000000002,449,88.127
+Open Map,Giant,A*,73,255.97400000000002,449,86.88
+Open Map,Giant,A*,74,255.97400000000002,449,85.163
+Open Map,Giant,A*,75,255.97400000000002,449,87.718
+Open Map,Giant,A*,76,255.97400000000002,449,82.571
+Open Map,Giant,A*,77,255.97400000000002,449,82.583
+Open Map,Giant,A*,78,255.97400000000002,449,78.255
+Open Map,Giant,A*,79,255.97400000000002,449,78.007
+Open Map,Giant,A*,80,255.97400000000002,449,79.413
+Open Map,Giant,A*,81,255.97400000000002,449,92.355
+Open Map,Giant,A*,82,255.97400000000002,449,104.828
+Open Map,Giant,A*,83,255.97400000000002,449,84.623
+Open Map,Giant,A*,84,255.97400000000002,449,83.866
+Open Map,Giant,A*,85,255.97400000000002,449,80.486
+Open Map,Giant,A*,86,255.97400000000002,449,82.209
+Open Map,Giant,A*,87,255.97400000000002,449,79.093
+Open Map,Giant,A*,88,255.97400000000002,449,79.076
+Open Map,Giant,A*,89,255.97400000000002,449,81.75
+Open Map,Giant,A*,90,255.97400000000002,449,78.893
+Open Map,Giant,A*,91,255.97400000000002,449,84.297
+Open Map,Giant,A*,92,255.97400000000002,449,97.466
+Open Map,Giant,A*,93,255.97400000000002,449,79.37
+Open Map,Giant,A*,94,255.97400000000002,449,78.044
+Open Map,Giant,A*,95,255.97400000000002,449,81.365
+Open Map,Giant,A*,96,255.97400000000002,449,81.194
+Open Map,Giant,A*,97,255.97400000000002,449,81.841
+Open Map,Giant,A*,98,255.97400000000002,449,84.169
+Open Map,Giant,A*,99,255.97400000000002,449,82.274
+Open Map,Giant,A*,100,255.97400000000002,449,80.45
+Open Map,Goblin,Dijkstra,1,251.044,8812,282.55
+Open Map,Goblin,Dijkstra,2,251.044,8812,244.57
+Open Map,Goblin,Dijkstra,3,251.044,8812,275.013
+Open Map,Goblin,Dijkstra,4,251.044,8812,295.702
+Open Map,Goblin,Dijkstra,5,251.044,8812,246.156
+Open Map,Goblin,Dijkstra,6,251.044,8812,282.544
+Open Map,Goblin,Dijkstra,7,251.044,8812,246.382
+Open Map,Goblin,Dijkstra,8,251.044,8812,245.845
+Open Map,Goblin,Dijkstra,9,251.044,8812,255.135
+Open Map,Goblin,Dijkstra,10,251.044,8812,254.562
+Open Map,Goblin,Dijkstra,11,251.044,8812,243.835
+Open Map,Goblin,Dijkstra,12,251.044,8812,305.198
+Open Map,Goblin,Dijkstra,13,251.044,8812,337.256
+Open Map,Goblin,Dijkstra,14,251.044,8812,291.359
+Open Map,Goblin,Dijkstra,15,251.044,8812,227.747
+Open Map,Goblin,Dijkstra,16,251.044,8812,253.33
+Open Map,Goblin,Dijkstra,17,251.044,8812,263.15
+Open Map,Goblin,Dijkstra,18,251.044,8812,285.672
+Open Map,Goblin,Dijkstra,19,251.044,8812,243.782
+Open Map,Goblin,Dijkstra,20,251.044,8812,247.67
+Open Map,Goblin,Dijkstra,21,251.044,8812,290.599
+Open Map,Goblin,Dijkstra,22,251.044,8812,249.349
+Open Map,Goblin,Dijkstra,23,251.044,8812,294.282
+Open Map,Goblin,Dijkstra,24,251.044,8812,264.913
+Open Map,Goblin,Dijkstra,25,251.044,8812,253.86
+Open Map,Goblin,Dijkstra,26,251.044,8812,341.962
+Open Map,Goblin,Dijkstra,27,251.044,8812,350.712
+Open Map,Goblin,Dijkstra,28,251.044,8812,240.474
+Open Map,Goblin,Dijkstra,29,251.044,8812,254.24
+Open Map,Goblin,Dijkstra,30,251.044,8812,252.907
+Open Map,Goblin,Dijkstra,31,251.044,8812,257.809
+Open Map,Goblin,Dijkstra,32,251.044,8812,249.984
+Open Map,Goblin,Dijkstra,33,251.044,8812,236.294
+Open Map,Goblin,Dijkstra,34,251.044,8812,271.515
+Open Map,Goblin,Dijkstra,35,251.044,8812,240.654
+Open Map,Goblin,Dijkstra,36,251.044,8812,258.197
+Open Map,Goblin,Dijkstra,37,251.044,8812,250.528
+Open Map,Goblin,Dijkstra,38,251.044,8812,262.142
+Open Map,Goblin,Dijkstra,39,251.044,8812,239.274
+Open Map,Goblin,Dijkstra,40,251.044,8812,279.234
+Open Map,Goblin,Dijkstra,41,251.044,8812,266.105
+Open Map,Goblin,Dijkstra,42,251.044,8812,254.762
+Open Map,Goblin,Dijkstra,43,251.044,8812,266.427
+Open Map,Goblin,Dijkstra,44,251.044,8812,315.592
+Open Map,Goblin,Dijkstra,45,251.044,8812,324.499
+Open Map,Goblin,Dijkstra,46,251.044,8812,279.196
+Open Map,Goblin,Dijkstra,47,251.044,8812,242.629
+Open Map,Goblin,Dijkstra,48,251.044,8812,244.749
+Open Map,Goblin,Dijkstra,49,251.044,8812,291.843
+Open Map,Goblin,Dijkstra,50,251.044,8812,255.787
+Open Map,Goblin,Dijkstra,51,251.044,8812,239.507
+Open Map,Goblin,Dijkstra,52,251.044,8812,235.24
+Open Map,Goblin,Dijkstra,53,251.044,8812,274.589
+Open Map,Goblin,Dijkstra,54,251.044,8812,265.909
+Open Map,Goblin,Dijkstra,55,251.044,8812,268.835
+Open Map,Goblin,Dijkstra,56,251.044,8812,262.964
+Open Map,Goblin,Dijkstra,57,251.044,8812,269.162
+Open Map,Goblin,Dijkstra,58,251.044,8812,266.53
+Open Map,Goblin,Dijkstra,59,251.044,8812,239.112
+Open Map,Goblin,Dijkstra,60,251.044,8812,252.858
+Open Map,Goblin,Dijkstra,61,251.044,8812,229.952
+Open Map,Goblin,Dijkstra,62,251.044,8812,271.062
+Open Map,Goblin,Dijkstra,63,251.044,8812,238.772
+Open Map,Goblin,Dijkstra,64,251.044,8812,245.88
+Open Map,Goblin,Dijkstra,65,251.044,8812,244.123
+Open Map,Goblin,Dijkstra,66,251.044,8812,298.931
+Open Map,Goblin,Dijkstra,67,251.044,8812,249.622
+Open Map,Goblin,Dijkstra,68,251.044,8812,256.306
+Open Map,Goblin,Dijkstra,69,251.044,8812,236.711
+Open Map,Goblin,Dijkstra,70,251.044,8812,231.144
+Open Map,Goblin,Dijkstra,71,251.044,8812,233.698
+Open Map,Goblin,Dijkstra,72,251.044,8812,274.49
+Open Map,Goblin,Dijkstra,73,251.044,8812,406.252
+Open Map,Goblin,Dijkstra,74,251.044,8812,277.435
+Open Map,Goblin,Dijkstra,75,251.044,8812,392.115
+Open Map,Goblin,Dijkstra,76,251.044,8812,286.815
+Open Map,Goblin,Dijkstra,77,251.044,8812,240.904
+Open Map,Goblin,Dijkstra,78,251.044,8812,248.306
+Open Map,Goblin,Dijkstra,79,251.044,8812,242.495
+Open Map,Goblin,Dijkstra,80,251.044,8812,226.601
+Open Map,Goblin,Dijkstra,81,251.044,8812,231.537
+Open Map,Goblin,Dijkstra,82,251.044,8812,229.337
+Open Map,Goblin,Dijkstra,83,251.044,8812,232.97
+Open Map,Goblin,Dijkstra,84,251.044,8812,226.729
+Open Map,Goblin,Dijkstra,85,251.044,8812,240.585
+Open Map,Goblin,Dijkstra,86,251.044,8812,259.169
+Open Map,Goblin,Dijkstra,87,251.044,8812,227.495
+Open Map,Goblin,Dijkstra,88,251.044,8812,233.986
+Open Map,Goblin,Dijkstra,89,251.044,8812,224.188
+Open Map,Goblin,Dijkstra,90,251.044,8812,227.003
+Open Map,Goblin,Dijkstra,91,251.044,8812,230.238
+Open Map,Goblin,Dijkstra,92,251.044,8812,225.522
+Open Map,Goblin,Dijkstra,93,251.044,8812,229.886
+Open Map,Goblin,Dijkstra,94,251.044,8812,278.412
+Open Map,Goblin,Dijkstra,95,251.044,8812,284.996
+Open Map,Goblin,Dijkstra,96,251.044,8812,240.577
+Open Map,Goblin,Dijkstra,97,251.044,8812,236.954
+Open Map,Goblin,Dijkstra,98,251.044,8812,247.819
+Open Map,Goblin,Dijkstra,99,251.044,8812,231.626
+Open Map,Goblin,Dijkstra,100,251.044,8812,289.423
+Open Map,Goblin,A*,1,251.044,719,97.447
+Open Map,Goblin,A*,2,251.044,719,107.761
+Open Map,Goblin,A*,3,251.044,719,107.456
+Open Map,Goblin,A*,4,251.044,719,95.952
+Open Map,Goblin,A*,5,251.044,719,110.574
+Open Map,Goblin,A*,6,251.044,719,103.932
+Open Map,Goblin,A*,7,251.044,719,255.83
+Open Map,Goblin,A*,8,251.044,719,93.625
+Open Map,Goblin,A*,9,251.044,719,84.309
+Open Map,Goblin,A*,10,251.044,719,95.894
+Open Map,Goblin,A*,11,251.044,719,91.355
+Open Map,Goblin,A*,12,251.044,719,88.981
+Open Map,Goblin,A*,13,251.044,719,90.603
+Open Map,Goblin,A*,14,251.044,719,88.986
+Open Map,Goblin,A*,15,251.044,719,92.714
+Open Map,Goblin,A*,16,251.044,719,91.438
+Open Map,Goblin,A*,17,251.044,719,88.21
+Open Map,Goblin,A*,18,251.044,719,87.599
+Open Map,Goblin,A*,19,251.044,719,88.231
+Open Map,Goblin,A*,20,251.044,719,93.443
+Open Map,Goblin,A*,21,251.044,719,85.71
+Open Map,Goblin,A*,22,251.044,719,86.547
+Open Map,Goblin,A*,23,251.044,719,83.337
+Open Map,Goblin,A*,24,251.044,719,96.141
+Open Map,Goblin,A*,25,251.044,719,87.704
+Open Map,Goblin,A*,26,251.044,719,84.982
+Open Map,Goblin,A*,27,251.044,719,81.933
+Open Map,Goblin,A*,28,251.044,719,84.137
+Open Map,Goblin,A*,29,251.044,719,126.06
+Open Map,Goblin,A*,30,251.044,719,83.275
+Open Map,Goblin,A*,31,251.044,719,87.689
+Open Map,Goblin,A*,32,251.044,719,84.843
+Open Map,Goblin,A*,33,251.044,719,83.061
+Open Map,Goblin,A*,34,251.044,719,86.084
+Open Map,Goblin,A*,35,251.044,719,90.432
+Open Map,Goblin,A*,36,251.044,719,83.379
+Open Map,Goblin,A*,37,251.044,719,86.313
+Open Map,Goblin,A*,38,251.044,719,84.702
+Open Map,Goblin,A*,39,251.044,719,84.748
+Open Map,Goblin,A*,40,251.044,719,87.211
+Open Map,Goblin,A*,41,251.044,719,86.411
+Open Map,Goblin,A*,42,251.044,719,86.948
+Open Map,Goblin,A*,43,251.044,719,83.146
+Open Map,Goblin,A*,44,251.044,719,82.521
+Open Map,Goblin,A*,45,251.044,719,84.767
+Open Map,Goblin,A*,46,251.044,719,86.552
+Open Map,Goblin,A*,47,251.044,719,105.737
+Open Map,Goblin,A*,48,251.044,719,83.244
+Open Map,Goblin,A*,49,251.044,719,82.646
+Open Map,Goblin,A*,50,251.044,719,84.37
+Open Map,Goblin,A*,51,251.044,719,91.609
+Open Map,Goblin,A*,52,251.044,719,106.32
+Open Map,Goblin,A*,53,251.044,719,84.039
+Open Map,Goblin,A*,54,251.044,719,84.766
+Open Map,Goblin,A*,55,251.044,719,90.872
+Open Map,Goblin,A*,56,251.044,719,88.72
+Open Map,Goblin,A*,57,251.044,719,100.701
+Open Map,Goblin,A*,58,251.044,719,85.619
+Open Map,Goblin,A*,59,251.044,719,85.234
+Open Map,Goblin,A*,60,251.044,719,82.314
+Open Map,Goblin,A*,61,251.044,719,82.351
+Open Map,Goblin,A*,62,251.044,719,82.38
+Open Map,Goblin,A*,63,251.044,719,85.561
+Open Map,Goblin,A*,64,251.044,719,84.547
+Open Map,Goblin,A*,65,251.044,719,83.877
+Open Map,Goblin,A*,66,251.044,719,83.336
+Open Map,Goblin,A*,67,251.044,719,86.629
+Open Map,Goblin,A*,68,251.044,719,84.247
+Open Map,Goblin,A*,69,251.044,719,87.467
+Open Map,Goblin,A*,70,251.044,719,86.478
+Open Map,Goblin,A*,71,251.044,719,87.063
+Open Map,Goblin,A*,72,251.044,719,83.429
+Open Map,Goblin,A*,73,251.044,719,82.776
+Open Map,Goblin,A*,74,251.044,719,85.048
+Open Map,Goblin,A*,75,251.044,719,86.484
+Open Map,Goblin,A*,76,251.044,719,81.691
+Open Map,Goblin,A*,77,251.044,719,82.26
+Open Map,Goblin,A*,78,251.044,719,82.479
+Open Map,Goblin,A*,79,251.044,719,86.322
+Open Map,Goblin,A*,80,251.044,719,84.734
+Open Map,Goblin,A*,81,251.044,719,86.112
+Open Map,Goblin,A*,82,251.044,719,100.587
+Open Map,Goblin,A*,83,251.044,719,84.225
+Open Map,Goblin,A*,84,251.044,719,83.25
+Open Map,Goblin,A*,85,251.044,719,84.003
+Open Map,Goblin,A*,86,251.044,719,84.062
+Open Map,Goblin,A*,87,251.044,719,87.696
+Open Map,Goblin,A*,88,251.044,719,82.14
+Open Map,Goblin,A*,89,251.044,719,86.899
+Open Map,Goblin,A*,90,251.044,719,98.339
+Open Map,Goblin,A*,91,251.044,719,90.51
+Open Map,Goblin,A*,92,251.044,719,88.667
+Open Map,Goblin,A*,93,251.044,719,83.776
+Open Map,Goblin,A*,94,251.044,719,83.62
+Open Map,Goblin,A*,95,251.044,719,85.918
+Open Map,Goblin,A*,96,251.044,719,86.059
+Open Map,Goblin,A*,97,251.044,719,83.964
+Open Map,Goblin,A*,98,251.044,719,84.54
+Open Map,Goblin,A*,99,251.044,719,84.359
+Open Map,Goblin,A*,100,251.044,719,82.887
+Medium Ring Base,Barbarian,Dijkstra,1,208.764,4346,133.813
+Medium Ring Base,Barbarian,Dijkstra,2,208.764,4346,118.107
+Medium Ring Base,Barbarian,Dijkstra,3,208.764,4346,116.8
+Medium Ring Base,Barbarian,Dijkstra,4,208.764,4346,118.906
+Medium Ring Base,Barbarian,Dijkstra,5,208.764,4346,119.006
+Medium Ring Base,Barbarian,Dijkstra,6,208.764,4346,119.452
+Medium Ring Base,Barbarian,Dijkstra,7,208.764,4346,128.425
+Medium Ring Base,Barbarian,Dijkstra,8,208.764,4346,117.576
+Medium Ring Base,Barbarian,Dijkstra,9,208.764,4346,125.312
+Medium Ring Base,Barbarian,Dijkstra,10,208.764,4346,120.64
+Medium Ring Base,Barbarian,Dijkstra,11,208.764,4346,123.14
+Medium Ring Base,Barbarian,Dijkstra,12,208.764,4346,128.751
+Medium Ring Base,Barbarian,Dijkstra,13,208.764,4346,124.555
+Medium Ring Base,Barbarian,Dijkstra,14,208.764,4346,135.701
+Medium Ring Base,Barbarian,Dijkstra,15,208.764,4346,118.582
+Medium Ring Base,Barbarian,Dijkstra,16,208.764,4346,117.837
+Medium Ring Base,Barbarian,Dijkstra,17,208.764,4346,119.914
+Medium Ring Base,Barbarian,Dijkstra,18,208.764,4346,123.618
+Medium Ring Base,Barbarian,Dijkstra,19,208.764,4346,121.709
+Medium Ring Base,Barbarian,Dijkstra,20,208.764,4346,119.769
+Medium Ring Base,Barbarian,Dijkstra,21,208.764,4346,135.99
+Medium Ring Base,Barbarian,Dijkstra,22,208.764,4346,124.318
+Medium Ring Base,Barbarian,Dijkstra,23,208.764,4346,119.43
+Medium Ring Base,Barbarian,Dijkstra,24,208.764,4346,118.121
+Medium Ring Base,Barbarian,Dijkstra,25,208.764,4346,119.28
+Medium Ring Base,Barbarian,Dijkstra,26,208.764,4346,119.478
+Medium Ring Base,Barbarian,Dijkstra,27,208.764,4346,124.328
+Medium Ring Base,Barbarian,Dijkstra,28,208.764,4346,117.353
+Medium Ring Base,Barbarian,Dijkstra,29,208.764,4346,117.742
+Medium Ring Base,Barbarian,Dijkstra,30,208.764,4346,121.379
+Medium Ring Base,Barbarian,Dijkstra,31,208.764,4346,117.251
+Medium Ring Base,Barbarian,Dijkstra,32,208.764,4346,147.678
+Medium Ring Base,Barbarian,Dijkstra,33,208.764,4346,116.841
+Medium Ring Base,Barbarian,Dijkstra,34,208.764,4346,121.393
+Medium Ring Base,Barbarian,Dijkstra,35,208.764,4346,132.748
+Medium Ring Base,Barbarian,Dijkstra,36,208.764,4346,119.331
+Medium Ring Base,Barbarian,Dijkstra,37,208.764,4346,117.169
+Medium Ring Base,Barbarian,Dijkstra,38,208.764,4346,118.983
+Medium Ring Base,Barbarian,Dijkstra,39,208.764,4346,117.712
+Medium Ring Base,Barbarian,Dijkstra,40,208.764,4346,122.295
+Medium Ring Base,Barbarian,Dijkstra,41,208.764,4346,118.816
+Medium Ring Base,Barbarian,Dijkstra,42,208.764,4346,116.656
+Medium Ring Base,Barbarian,Dijkstra,43,208.764,4346,119.398
+Medium Ring Base,Barbarian,Dijkstra,44,208.764,4346,118.93
+Medium Ring Base,Barbarian,Dijkstra,45,208.764,4346,123.986
+Medium Ring Base,Barbarian,Dijkstra,46,208.764,4346,119.204
+Medium Ring Base,Barbarian,Dijkstra,47,208.764,4346,125.895
+Medium Ring Base,Barbarian,Dijkstra,48,208.764,4346,124.126
+Medium Ring Base,Barbarian,Dijkstra,49,208.764,4346,132.68
+Medium Ring Base,Barbarian,Dijkstra,50,208.764,4346,123.179
+Medium Ring Base,Barbarian,Dijkstra,51,208.764,4346,120.884
+Medium Ring Base,Barbarian,Dijkstra,52,208.764,4346,118.778
+Medium Ring Base,Barbarian,Dijkstra,53,208.764,4346,119.834
+Medium Ring Base,Barbarian,Dijkstra,54,208.764,4346,119.991
+Medium Ring Base,Barbarian,Dijkstra,55,208.764,4346,122.714
+Medium Ring Base,Barbarian,Dijkstra,56,208.764,4346,122.243
+Medium Ring Base,Barbarian,Dijkstra,57,208.764,4346,121.128
+Medium Ring Base,Barbarian,Dijkstra,58,208.764,4346,123.055
+Medium Ring Base,Barbarian,Dijkstra,59,208.764,4346,122.735
+Medium Ring Base,Barbarian,Dijkstra,60,208.764,4346,126.781
+Medium Ring Base,Barbarian,Dijkstra,61,208.764,4346,137.308
+Medium Ring Base,Barbarian,Dijkstra,62,208.764,4346,124.626
+Medium Ring Base,Barbarian,Dijkstra,63,208.764,4346,123.069
+Medium Ring Base,Barbarian,Dijkstra,64,208.764,4346,141.046
+Medium Ring Base,Barbarian,Dijkstra,65,208.764,4346,348.794
+Medium Ring Base,Barbarian,Dijkstra,66,208.764,4346,168.173
+Medium Ring Base,Barbarian,Dijkstra,67,208.764,4346,130.274
+Medium Ring Base,Barbarian,Dijkstra,68,208.764,4346,158.467
+Medium Ring Base,Barbarian,Dijkstra,69,208.764,4346,125.346
+Medium Ring Base,Barbarian,Dijkstra,70,208.764,4346,138.006
+Medium Ring Base,Barbarian,Dijkstra,71,208.764,4346,126.93
+Medium Ring Base,Barbarian,Dijkstra,72,208.764,4346,123.5
+Medium Ring Base,Barbarian,Dijkstra,73,208.764,4346,128.513
+Medium Ring Base,Barbarian,Dijkstra,74,208.764,4346,122.088
+Medium Ring Base,Barbarian,Dijkstra,75,208.764,4346,118.888
+Medium Ring Base,Barbarian,Dijkstra,76,208.764,4346,126.778
+Medium Ring Base,Barbarian,Dijkstra,77,208.764,4346,134.84
+Medium Ring Base,Barbarian,Dijkstra,78,208.764,4346,128.024
+Medium Ring Base,Barbarian,Dijkstra,79,208.764,4346,128.335
+Medium Ring Base,Barbarian,Dijkstra,80,208.764,4346,130.1
+Medium Ring Base,Barbarian,Dijkstra,81,208.764,4346,129.812
+Medium Ring Base,Barbarian,Dijkstra,82,208.764,4346,319.029
+Medium Ring Base,Barbarian,Dijkstra,83,208.764,4346,190.504
+Medium Ring Base,Barbarian,Dijkstra,84,208.764,4346,128.5
+Medium Ring Base,Barbarian,Dijkstra,85,208.764,4346,147.877
+Medium Ring Base,Barbarian,Dijkstra,86,208.764,4346,144.806
+Medium Ring Base,Barbarian,Dijkstra,87,208.764,4346,132.036
+Medium Ring Base,Barbarian,Dijkstra,88,208.764,4346,133.496
+Medium Ring Base,Barbarian,Dijkstra,89,208.764,4346,135.604
+Medium Ring Base,Barbarian,Dijkstra,90,208.764,4346,135.034
+Medium Ring Base,Barbarian,Dijkstra,91,208.764,4346,141.106
+Medium Ring Base,Barbarian,Dijkstra,92,208.764,4346,141.227
+Medium Ring Base,Barbarian,Dijkstra,93,208.764,4346,132.219
+Medium Ring Base,Barbarian,Dijkstra,94,208.764,4346,139.874
+Medium Ring Base,Barbarian,Dijkstra,95,208.764,4346,127.352
+Medium Ring Base,Barbarian,Dijkstra,96,208.764,4346,139.546
+Medium Ring Base,Barbarian,Dijkstra,97,208.764,4346,189.876
+Medium Ring Base,Barbarian,Dijkstra,98,208.764,4346,141.443
+Medium Ring Base,Barbarian,Dijkstra,99,208.764,4346,136.797
+Medium Ring Base,Barbarian,Dijkstra,100,208.764,4346,145.98
+Medium Ring Base,Barbarian,A*,1,208.764,2099,106.806
+Medium Ring Base,Barbarian,A*,2,208.764,2099,84.027
+Medium Ring Base,Barbarian,A*,3,208.764,2099,84.656
+Medium Ring Base,Barbarian,A*,4,208.764,2099,81.301
+Medium Ring Base,Barbarian,A*,5,208.764,2099,80.774
+Medium Ring Base,Barbarian,A*,6,208.764,2099,84.271
+Medium Ring Base,Barbarian,A*,7,208.764,2099,83.084
+Medium Ring Base,Barbarian,A*,8,208.764,2099,122.132
+Medium Ring Base,Barbarian,A*,9,208.764,2099,83.289
+Medium Ring Base,Barbarian,A*,10,208.764,2099,93.041
+Medium Ring Base,Barbarian,A*,11,208.764,2099,83.14
+Medium Ring Base,Barbarian,A*,12,208.764,2099,105.197
+Medium Ring Base,Barbarian,A*,13,208.764,2099,84.983
+Medium Ring Base,Barbarian,A*,14,208.764,2099,82.084
+Medium Ring Base,Barbarian,A*,15,208.764,2099,84.004
+Medium Ring Base,Barbarian,A*,16,208.764,2099,87.482
+Medium Ring Base,Barbarian,A*,17,208.764,2099,105.056
+Medium Ring Base,Barbarian,A*,18,208.764,2099,93.353
+Medium Ring Base,Barbarian,A*,19,208.764,2099,82.973
+Medium Ring Base,Barbarian,A*,20,208.764,2099,85.142
+Medium Ring Base,Barbarian,A*,21,208.764,2099,125.505
+Medium Ring Base,Barbarian,A*,22,208.764,2099,120.002
+Medium Ring Base,Barbarian,A*,23,208.764,2099,92.786
+Medium Ring Base,Barbarian,A*,24,208.764,2099,83.942
+Medium Ring Base,Barbarian,A*,25,208.764,2099,85.764
+Medium Ring Base,Barbarian,A*,26,208.764,2099,83.898
+Medium Ring Base,Barbarian,A*,27,208.764,2099,86.527
+Medium Ring Base,Barbarian,A*,28,208.764,2099,86.956
+Medium Ring Base,Barbarian,A*,29,208.764,2099,90.307
+Medium Ring Base,Barbarian,A*,30,208.764,2099,83.958
+Medium Ring Base,Barbarian,A*,31,208.764,2099,83.086
+Medium Ring Base,Barbarian,A*,32,208.764,2099,85.651
+Medium Ring Base,Barbarian,A*,33,208.764,2099,84.651
+Medium Ring Base,Barbarian,A*,34,208.764,2099,94.96
+Medium Ring Base,Barbarian,A*,35,208.764,2099,84.755
+Medium Ring Base,Barbarian,A*,36,208.764,2099,98.049
+Medium Ring Base,Barbarian,A*,37,208.764,2099,81.648
+Medium Ring Base,Barbarian,A*,38,208.764,2099,88.856
+Medium Ring Base,Barbarian,A*,39,208.764,2099,81.913
+Medium Ring Base,Barbarian,A*,40,208.764,2099,82.925
+Medium Ring Base,Barbarian,A*,41,208.764,2099,80.495
+Medium Ring Base,Barbarian,A*,42,208.764,2099,80.932
+Medium Ring Base,Barbarian,A*,43,208.764,2099,83.447
+Medium Ring Base,Barbarian,A*,44,208.764,2099,85.042
+Medium Ring Base,Barbarian,A*,45,208.764,2099,84.822
+Medium Ring Base,Barbarian,A*,46,208.764,2099,90.41
+Medium Ring Base,Barbarian,A*,47,208.764,2099,87.072
+Medium Ring Base,Barbarian,A*,48,208.764,2099,90.231
+Medium Ring Base,Barbarian,A*,49,208.764,2099,107.241
+Medium Ring Base,Barbarian,A*,50,208.764,2099,104.65
+Medium Ring Base,Barbarian,A*,51,208.764,2099,97.977
+Medium Ring Base,Barbarian,A*,52,208.764,2099,95.192
+Medium Ring Base,Barbarian,A*,53,208.764,2099,87.323
+Medium Ring Base,Barbarian,A*,54,208.764,2099,84.962
+Medium Ring Base,Barbarian,A*,55,208.764,2099,81.943
+Medium Ring Base,Barbarian,A*,56,208.764,2099,87.673
+Medium Ring Base,Barbarian,A*,57,208.764,2099,95.839
+Medium Ring Base,Barbarian,A*,58,208.764,2099,95.359
+Medium Ring Base,Barbarian,A*,59,208.764,2099,126.737
+Medium Ring Base,Barbarian,A*,60,208.764,2099,117.501
+Medium Ring Base,Barbarian,A*,61,208.764,2099,89.144
+Medium Ring Base,Barbarian,A*,62,208.764,2099,86.874
+Medium Ring Base,Barbarian,A*,63,208.764,2099,126.171
+Medium Ring Base,Barbarian,A*,64,208.764,2099,81.106
+Medium Ring Base,Barbarian,A*,65,208.764,2099,83.74
+Medium Ring Base,Barbarian,A*,66,208.764,2099,97.433
+Medium Ring Base,Barbarian,A*,67,208.764,2099,109.217
+Medium Ring Base,Barbarian,A*,68,208.764,2099,102.237
+Medium Ring Base,Barbarian,A*,69,208.764,2099,102.888
+Medium Ring Base,Barbarian,A*,70,208.764,2099,100.918
+Medium Ring Base,Barbarian,A*,71,208.764,2099,91.941
+Medium Ring Base,Barbarian,A*,72,208.764,2099,92.79
+Medium Ring Base,Barbarian,A*,73,208.764,2099,87.698
+Medium Ring Base,Barbarian,A*,74,208.764,2099,83.581
+Medium Ring Base,Barbarian,A*,75,208.764,2099,95.923
+Medium Ring Base,Barbarian,A*,76,208.764,2099,82.283
+Medium Ring Base,Barbarian,A*,77,208.764,2099,98.017
+Medium Ring Base,Barbarian,A*,78,208.764,2099,89.327
+Medium Ring Base,Barbarian,A*,79,208.764,2099,86.288
+Medium Ring Base,Barbarian,A*,80,208.764,2099,85.118
+Medium Ring Base,Barbarian,A*,81,208.764,2099,90.865
+Medium Ring Base,Barbarian,A*,82,208.764,2099,86.38
+Medium Ring Base,Barbarian,A*,83,208.764,2099,85.589
+Medium Ring Base,Barbarian,A*,84,208.764,2099,93.1
+Medium Ring Base,Barbarian,A*,85,208.764,2099,107.172
+Medium Ring Base,Barbarian,A*,86,208.764,2099,133.749
+Medium Ring Base,Barbarian,A*,87,208.764,2099,103.103
+Medium Ring Base,Barbarian,A*,88,208.764,2099,84.913
+Medium Ring Base,Barbarian,A*,89,208.764,2099,97.682
+Medium Ring Base,Barbarian,A*,90,208.764,2099,96.449
+Medium Ring Base,Barbarian,A*,91,208.764,2099,89.008
+Medium Ring Base,Barbarian,A*,92,208.764,2099,89.387
+Medium Ring Base,Barbarian,A*,93,208.764,2099,86.911
+Medium Ring Base,Barbarian,A*,94,208.764,2099,89.985
+Medium Ring Base,Barbarian,A*,95,208.764,2099,85.04
+Medium Ring Base,Barbarian,A*,96,208.764,2099,87.7
+Medium Ring Base,Barbarian,A*,97,208.764,2099,91.039
+Medium Ring Base,Barbarian,A*,98,208.764,2099,84.833
+Medium Ring Base,Barbarian,A*,99,208.764,2099,85.663
+Medium Ring Base,Barbarian,A*,100,208.764,2099,85.862
+Medium Ring Base,Giant,Dijkstra,1,231.796,4992,173.625
+Medium Ring Base,Giant,Dijkstra,2,231.796,4992,154.873
+Medium Ring Base,Giant,Dijkstra,3,231.796,4992,171.441
+Medium Ring Base,Giant,Dijkstra,4,231.796,4992,159.436
+Medium Ring Base,Giant,Dijkstra,5,231.796,4992,180.158
+Medium Ring Base,Giant,Dijkstra,6,231.796,4992,151.752
+Medium Ring Base,Giant,Dijkstra,7,231.796,4992,160.217
+Medium Ring Base,Giant,Dijkstra,8,231.796,4992,158.643
+Medium Ring Base,Giant,Dijkstra,9,231.796,4992,155.373
+Medium Ring Base,Giant,Dijkstra,10,231.796,4992,158.905
+Medium Ring Base,Giant,Dijkstra,11,231.796,4992,157.255
+Medium Ring Base,Giant,Dijkstra,12,231.796,4992,160.591
+Medium Ring Base,Giant,Dijkstra,13,231.796,4992,151.53
+Medium Ring Base,Giant,Dijkstra,14,231.796,4992,186.932
+Medium Ring Base,Giant,Dijkstra,15,231.796,4992,160.899
+Medium Ring Base,Giant,Dijkstra,16,231.796,4992,156.798
+Medium Ring Base,Giant,Dijkstra,17,231.796,4992,166.189
+Medium Ring Base,Giant,Dijkstra,18,231.796,4992,159.037
+Medium Ring Base,Giant,Dijkstra,19,231.796,4992,217.162
+Medium Ring Base,Giant,Dijkstra,20,231.796,4992,255.818
+Medium Ring Base,Giant,Dijkstra,21,231.796,4992,269.885
+Medium Ring Base,Giant,Dijkstra,22,231.796,4992,154.671
+Medium Ring Base,Giant,Dijkstra,23,231.796,4992,156.371
+Medium Ring Base,Giant,Dijkstra,24,231.796,4992,164.65
+Medium Ring Base,Giant,Dijkstra,25,231.796,4992,159.12
+Medium Ring Base,Giant,Dijkstra,26,231.796,4992,201.183
+Medium Ring Base,Giant,Dijkstra,27,231.796,4992,212.479
+Medium Ring Base,Giant,Dijkstra,28,231.796,4992,153.682
+Medium Ring Base,Giant,Dijkstra,29,231.796,4992,159.137
+Medium Ring Base,Giant,Dijkstra,30,231.796,4992,165.962
+Medium Ring Base,Giant,Dijkstra,31,231.796,4992,170.543
+Medium Ring Base,Giant,Dijkstra,32,231.796,4992,159.794
+Medium Ring Base,Giant,Dijkstra,33,231.796,4992,164.049
+Medium Ring Base,Giant,Dijkstra,34,231.796,4992,161.346
+Medium Ring Base,Giant,Dijkstra,35,231.796,4992,159.452
+Medium Ring Base,Giant,Dijkstra,36,231.796,4992,170.581
+Medium Ring Base,Giant,Dijkstra,37,231.796,4992,218.074
+Medium Ring Base,Giant,Dijkstra,38,231.796,4992,153.647
+Medium Ring Base,Giant,Dijkstra,39,231.796,4992,206.397
+Medium Ring Base,Giant,Dijkstra,40,231.796,4992,160.746
+Medium Ring Base,Giant,Dijkstra,41,231.796,4992,158.838
+Medium Ring Base,Giant,Dijkstra,42,231.796,4992,164.846
+Medium Ring Base,Giant,Dijkstra,43,231.796,4992,165.104
+Medium Ring Base,Giant,Dijkstra,44,231.796,4992,161.588
+Medium Ring Base,Giant,Dijkstra,45,231.796,4992,156.191
+Medium Ring Base,Giant,Dijkstra,46,231.796,4992,164.481
+Medium Ring Base,Giant,Dijkstra,47,231.796,4992,192.129
+Medium Ring Base,Giant,Dijkstra,48,231.796,4992,169.77
+Medium Ring Base,Giant,Dijkstra,49,231.796,4992,158.55
+Medium Ring Base,Giant,Dijkstra,50,231.796,4992,178.491
+Medium Ring Base,Giant,Dijkstra,51,231.796,4992,177.18
+Medium Ring Base,Giant,Dijkstra,52,231.796,4992,162.324
+Medium Ring Base,Giant,Dijkstra,53,231.796,4992,161.174
+Medium Ring Base,Giant,Dijkstra,54,231.796,4992,182.658
+Medium Ring Base,Giant,Dijkstra,55,231.796,4992,176.314
+Medium Ring Base,Giant,Dijkstra,56,231.796,4992,158.617
+Medium Ring Base,Giant,Dijkstra,57,231.796,4992,172.181
+Medium Ring Base,Giant,Dijkstra,58,231.796,4992,161.494
+Medium Ring Base,Giant,Dijkstra,59,231.796,4992,158.657
+Medium Ring Base,Giant,Dijkstra,60,231.796,4992,155.353
+Medium Ring Base,Giant,Dijkstra,61,231.796,4992,159.407
+Medium Ring Base,Giant,Dijkstra,62,231.796,4992,162.795
+Medium Ring Base,Giant,Dijkstra,63,231.796,4992,165.916
+Medium Ring Base,Giant,Dijkstra,64,231.796,4992,161.512
+Medium Ring Base,Giant,Dijkstra,65,231.796,4992,157.461
+Medium Ring Base,Giant,Dijkstra,66,231.796,4992,193.879
+Medium Ring Base,Giant,Dijkstra,67,231.796,4992,178.384
+Medium Ring Base,Giant,Dijkstra,68,231.796,4992,154.635
+Medium Ring Base,Giant,Dijkstra,69,231.796,4992,151.783
+Medium Ring Base,Giant,Dijkstra,70,231.796,4992,153.184
+Medium Ring Base,Giant,Dijkstra,71,231.796,4992,165.818
+Medium Ring Base,Giant,Dijkstra,72,231.796,4992,157.158
+Medium Ring Base,Giant,Dijkstra,73,231.796,4992,182.866
+Medium Ring Base,Giant,Dijkstra,74,231.796,4992,166.652
+Medium Ring Base,Giant,Dijkstra,75,231.796,4992,180.637
+Medium Ring Base,Giant,Dijkstra,76,231.796,4992,154.96
+Medium Ring Base,Giant,Dijkstra,77,231.796,4992,193.365
+Medium Ring Base,Giant,Dijkstra,78,231.796,4992,165.844
+Medium Ring Base,Giant,Dijkstra,79,231.796,4992,157.46
+Medium Ring Base,Giant,Dijkstra,80,231.796,4992,183.42
+Medium Ring Base,Giant,Dijkstra,81,231.796,4992,162.241
+Medium Ring Base,Giant,Dijkstra,82,231.796,4992,164.54
+Medium Ring Base,Giant,Dijkstra,83,231.796,4992,188.574
+Medium Ring Base,Giant,Dijkstra,84,231.796,4992,159.522
+Medium Ring Base,Giant,Dijkstra,85,231.796,4992,179.154
+Medium Ring Base,Giant,Dijkstra,86,231.796,4992,173.614
+Medium Ring Base,Giant,Dijkstra,87,231.796,4992,241.783
+Medium Ring Base,Giant,Dijkstra,88,231.796,4992,193.467
+Medium Ring Base,Giant,Dijkstra,89,231.796,4992,153.837
+Medium Ring Base,Giant,Dijkstra,90,231.796,4992,173.844
+Medium Ring Base,Giant,Dijkstra,91,231.796,4992,172.61
+Medium Ring Base,Giant,Dijkstra,92,231.796,4992,157.376
+Medium Ring Base,Giant,Dijkstra,93,231.796,4992,176.151
+Medium Ring Base,Giant,Dijkstra,94,231.796,4992,152.939
+Medium Ring Base,Giant,Dijkstra,95,231.796,4992,167.849
+Medium Ring Base,Giant,Dijkstra,96,231.796,4992,164.045
+Medium Ring Base,Giant,Dijkstra,97,231.796,4992,168.557
+Medium Ring Base,Giant,Dijkstra,98,231.796,4992,166.922
+Medium Ring Base,Giant,Dijkstra,99,231.796,4992,188.424
+Medium Ring Base,Giant,Dijkstra,100,231.796,4992,155.567
+Medium Ring Base,Giant,A*,1,231.796,2306,113.163
+Medium Ring Base,Giant,A*,2,231.796,2306,105.211
+Medium Ring Base,Giant,A*,3,231.796,2306,108.798
+Medium Ring Base,Giant,A*,4,231.796,2306,106.401
+Medium Ring Base,Giant,A*,5,231.796,2306,122.072
+Medium Ring Base,Giant,A*,6,231.796,2306,129.341
+Medium Ring Base,Giant,A*,7,231.796,2306,121.41
+Medium Ring Base,Giant,A*,8,231.796,2306,229.378
+Medium Ring Base,Giant,A*,9,231.796,2306,205.301
+Medium Ring Base,Giant,A*,10,231.796,2306,105.194
+Medium Ring Base,Giant,A*,11,231.796,2306,119.407
+Medium Ring Base,Giant,A*,12,231.796,2306,106.265
+Medium Ring Base,Giant,A*,13,231.796,2306,135.086
+Medium Ring Base,Giant,A*,14,231.796,2306,114.64
+Medium Ring Base,Giant,A*,15,231.796,2306,105.611
+Medium Ring Base,Giant,A*,16,231.796,2306,108.418
+Medium Ring Base,Giant,A*,17,231.796,2306,113.132
+Medium Ring Base,Giant,A*,18,231.796,2306,104.602
+Medium Ring Base,Giant,A*,19,231.796,2306,105.49
+Medium Ring Base,Giant,A*,20,231.796,2306,115.728
+Medium Ring Base,Giant,A*,21,231.796,2306,120.405
+Medium Ring Base,Giant,A*,22,231.796,2306,106.266
+Medium Ring Base,Giant,A*,23,231.796,2306,105.465
+Medium Ring Base,Giant,A*,24,231.796,2306,102.318
+Medium Ring Base,Giant,A*,25,231.796,2306,104.682
+Medium Ring Base,Giant,A*,26,231.796,2306,105.488
+Medium Ring Base,Giant,A*,27,231.796,2306,106.634
+Medium Ring Base,Giant,A*,28,231.796,2306,116.376
+Medium Ring Base,Giant,A*,29,231.796,2306,113.782
+Medium Ring Base,Giant,A*,30,231.796,2306,104.77
+Medium Ring Base,Giant,A*,31,231.796,2306,105.32
+Medium Ring Base,Giant,A*,32,231.796,2306,107.19
+Medium Ring Base,Giant,A*,33,231.796,2306,114.113
+Medium Ring Base,Giant,A*,34,231.796,2306,119.723
+Medium Ring Base,Giant,A*,35,231.796,2306,110.238
+Medium Ring Base,Giant,A*,36,231.796,2306,106.676
+Medium Ring Base,Giant,A*,37,231.796,2306,119.221
+Medium Ring Base,Giant,A*,38,231.796,2306,128.233
+Medium Ring Base,Giant,A*,39,231.796,2306,104.783
+Medium Ring Base,Giant,A*,40,231.796,2306,144.85
+Medium Ring Base,Giant,A*,41,231.796,2306,106.159
+Medium Ring Base,Giant,A*,42,231.796,2306,115.58
+Medium Ring Base,Giant,A*,43,231.796,2306,115.365
+Medium Ring Base,Giant,A*,44,231.796,2306,106.428
+Medium Ring Base,Giant,A*,45,231.796,2306,104.211
+Medium Ring Base,Giant,A*,46,231.796,2306,116.264
+Medium Ring Base,Giant,A*,47,231.796,2306,103.504
+Medium Ring Base,Giant,A*,48,231.796,2306,102.879
+Medium Ring Base,Giant,A*,49,231.796,2306,105.86
+Medium Ring Base,Giant,A*,50,231.796,2306,108.363
+Medium Ring Base,Giant,A*,51,231.796,2306,105.527
+Medium Ring Base,Giant,A*,52,231.796,2306,110.308
+Medium Ring Base,Giant,A*,53,231.796,2306,113.011
+Medium Ring Base,Giant,A*,54,231.796,2306,112.933
+Medium Ring Base,Giant,A*,55,231.796,2306,106.67
+Medium Ring Base,Giant,A*,56,231.796,2306,108.926
+Medium Ring Base,Giant,A*,57,231.796,2306,104.341
+Medium Ring Base,Giant,A*,58,231.796,2306,103.034
+Medium Ring Base,Giant,A*,59,231.796,2306,104.745
+Medium Ring Base,Giant,A*,60,231.796,2306,104.366
+Medium Ring Base,Giant,A*,61,231.796,2306,116.568
+Medium Ring Base,Giant,A*,62,231.796,2306,111.76
+Medium Ring Base,Giant,A*,63,231.796,2306,106.286
+Medium Ring Base,Giant,A*,64,231.796,2306,105.402
+Medium Ring Base,Giant,A*,65,231.796,2306,104.359
+Medium Ring Base,Giant,A*,66,231.796,2306,108.839
+Medium Ring Base,Giant,A*,67,231.796,2306,111.067
+Medium Ring Base,Giant,A*,68,231.796,2306,106.173
+Medium Ring Base,Giant,A*,69,231.796,2306,117.118
+Medium Ring Base,Giant,A*,70,231.796,2306,104.232
+Medium Ring Base,Giant,A*,71,231.796,2306,102.567
+Medium Ring Base,Giant,A*,72,231.796,2306,103.237
+Medium Ring Base,Giant,A*,73,231.796,2306,106.212
+Medium Ring Base,Giant,A*,74,231.796,2306,115.195
+Medium Ring Base,Giant,A*,75,231.796,2306,105.465
+Medium Ring Base,Giant,A*,76,231.796,2306,108.258
+Medium Ring Base,Giant,A*,77,231.796,2306,106.366
+Medium Ring Base,Giant,A*,78,231.796,2306,103.969
+Medium Ring Base,Giant,A*,79,231.796,2306,105.158
+Medium Ring Base,Giant,A*,80,231.796,2306,107.059
+Medium Ring Base,Giant,A*,81,231.796,2306,106.708
+Medium Ring Base,Giant,A*,82,231.796,2306,109.579
+Medium Ring Base,Giant,A*,83,231.796,2306,107.251
+Medium Ring Base,Giant,A*,84,231.796,2306,105.224
+Medium Ring Base,Giant,A*,85,231.796,2306,111.003
+Medium Ring Base,Giant,A*,86,231.796,2306,105.241
+Medium Ring Base,Giant,A*,87,231.796,2306,126.431
+Medium Ring Base,Giant,A*,88,231.796,2306,113.457
+Medium Ring Base,Giant,A*,89,231.796,2306,122.672
+Medium Ring Base,Giant,A*,90,231.796,2306,113.902
+Medium Ring Base,Giant,A*,91,231.796,2306,103.841
+Medium Ring Base,Giant,A*,92,231.796,2306,111.094
+Medium Ring Base,Giant,A*,93,231.796,2306,127.195
+Medium Ring Base,Giant,A*,94,231.796,2306,115.63
+Medium Ring Base,Giant,A*,95,231.796,2306,106.789
+Medium Ring Base,Giant,A*,96,231.796,2306,108.201
+Medium Ring Base,Giant,A*,97,231.796,2306,104.115
+Medium Ring Base,Giant,A*,98,231.796,2306,101.961
+Medium Ring Base,Giant,A*,99,231.796,2306,106.982
+Medium Ring Base,Giant,A*,100,231.796,2306,103.673
+Medium Ring Base,Goblin,Dijkstra,1,172.28,4889,193.634
+Medium Ring Base,Goblin,Dijkstra,2,172.28,4889,149.12
+Medium Ring Base,Goblin,Dijkstra,3,172.28,4889,148.916
+Medium Ring Base,Goblin,Dijkstra,4,172.28,4889,154.473
+Medium Ring Base,Goblin,Dijkstra,5,172.28,4889,152.201
+Medium Ring Base,Goblin,Dijkstra,6,172.28,4889,171.0
+Medium Ring Base,Goblin,Dijkstra,7,172.28,4889,154.501
+Medium Ring Base,Goblin,Dijkstra,8,172.28,4889,148.779
+Medium Ring Base,Goblin,Dijkstra,9,172.28,4889,161.616
+Medium Ring Base,Goblin,Dijkstra,10,172.28,4889,157.645
+Medium Ring Base,Goblin,Dijkstra,11,172.28,4889,148.544
+Medium Ring Base,Goblin,Dijkstra,12,172.28,4889,148.841
+Medium Ring Base,Goblin,Dijkstra,13,172.28,4889,152.32
+Medium Ring Base,Goblin,Dijkstra,14,172.28,4889,154.883
+Medium Ring Base,Goblin,Dijkstra,15,172.28,4889,150.432
+Medium Ring Base,Goblin,Dijkstra,16,172.28,4889,147.259
+Medium Ring Base,Goblin,Dijkstra,17,172.28,4889,152.215
+Medium Ring Base,Goblin,Dijkstra,18,172.28,4889,149.623
+Medium Ring Base,Goblin,Dijkstra,19,172.28,4889,154.727
+Medium Ring Base,Goblin,Dijkstra,20,172.28,4889,170.213
+Medium Ring Base,Goblin,Dijkstra,21,172.28,4889,154.763
+Medium Ring Base,Goblin,Dijkstra,22,172.28,4889,147.64
+Medium Ring Base,Goblin,Dijkstra,23,172.28,4889,150.324
+Medium Ring Base,Goblin,Dijkstra,24,172.28,4889,151.161
+Medium Ring Base,Goblin,Dijkstra,25,172.28,4889,147.762
+Medium Ring Base,Goblin,Dijkstra,26,172.28,4889,146.39
+Medium Ring Base,Goblin,Dijkstra,27,172.28,4889,150.225
+Medium Ring Base,Goblin,Dijkstra,28,172.28,4889,149.026
+Medium Ring Base,Goblin,Dijkstra,29,172.28,4889,155.799
+Medium Ring Base,Goblin,Dijkstra,30,172.28,4889,158.333
+Medium Ring Base,Goblin,Dijkstra,31,172.28,4889,166.58
+Medium Ring Base,Goblin,Dijkstra,32,172.28,4889,150.153
+Medium Ring Base,Goblin,Dijkstra,33,172.28,4889,154.454
+Medium Ring Base,Goblin,Dijkstra,34,172.28,4889,152.091
+Medium Ring Base,Goblin,Dijkstra,35,172.28,4889,156.74
+Medium Ring Base,Goblin,Dijkstra,36,172.28,4889,146.828
+Medium Ring Base,Goblin,Dijkstra,37,172.28,4889,147.595
+Medium Ring Base,Goblin,Dijkstra,38,172.28,4889,155.078
+Medium Ring Base,Goblin,Dijkstra,39,172.28,4889,147.627
+Medium Ring Base,Goblin,Dijkstra,40,172.28,4889,149.496
+Medium Ring Base,Goblin,Dijkstra,41,172.28,4889,151.173
+Medium Ring Base,Goblin,Dijkstra,42,172.28,4889,151.964
+Medium Ring Base,Goblin,Dijkstra,43,172.28,4889,150.518
+Medium Ring Base,Goblin,Dijkstra,44,172.28,4889,146.215
+Medium Ring Base,Goblin,Dijkstra,45,172.28,4889,151.405
+Medium Ring Base,Goblin,Dijkstra,46,172.28,4889,154.343
+Medium Ring Base,Goblin,Dijkstra,47,172.28,4889,159.187
+Medium Ring Base,Goblin,Dijkstra,48,172.28,4889,173.204
+Medium Ring Base,Goblin,Dijkstra,49,172.28,4889,171.897
+Medium Ring Base,Goblin,Dijkstra,50,172.28,4889,148.943
+Medium Ring Base,Goblin,Dijkstra,51,172.28,4889,147.499
+Medium Ring Base,Goblin,Dijkstra,52,172.28,4889,148.03
+Medium Ring Base,Goblin,Dijkstra,53,172.28,4889,149.501
+Medium Ring Base,Goblin,Dijkstra,54,172.28,4889,151.248
+Medium Ring Base,Goblin,Dijkstra,55,172.28,4889,179.367
+Medium Ring Base,Goblin,Dijkstra,56,172.28,4889,151.313
+Medium Ring Base,Goblin,Dijkstra,57,172.28,4889,147.711
+Medium Ring Base,Goblin,Dijkstra,58,172.28,4889,159.935
+Medium Ring Base,Goblin,Dijkstra,59,172.28,4889,149.613
+Medium Ring Base,Goblin,Dijkstra,60,172.28,4889,150.564
+Medium Ring Base,Goblin,Dijkstra,61,172.28,4889,148.469
+Medium Ring Base,Goblin,Dijkstra,62,172.28,4889,154.27
+Medium Ring Base,Goblin,Dijkstra,63,172.28,4889,146.763
+Medium Ring Base,Goblin,Dijkstra,64,172.28,4889,154.073
+Medium Ring Base,Goblin,Dijkstra,65,172.28,4889,154.398
+Medium Ring Base,Goblin,Dijkstra,66,172.28,4889,154.023
+Medium Ring Base,Goblin,Dijkstra,67,172.28,4889,148.778
+Medium Ring Base,Goblin,Dijkstra,68,172.28,4889,146.395
+Medium Ring Base,Goblin,Dijkstra,69,172.28,4889,152.644
+Medium Ring Base,Goblin,Dijkstra,70,172.28,4889,147.403
+Medium Ring Base,Goblin,Dijkstra,71,172.28,4889,155.825
+Medium Ring Base,Goblin,Dijkstra,72,172.28,4889,201.075
+Medium Ring Base,Goblin,Dijkstra,73,172.28,4889,154.529
+Medium Ring Base,Goblin,Dijkstra,74,172.28,4889,150.742
+Medium Ring Base,Goblin,Dijkstra,75,172.28,4889,152.5
+Medium Ring Base,Goblin,Dijkstra,76,172.28,4889,152.313
+Medium Ring Base,Goblin,Dijkstra,77,172.28,4889,182.936
+Medium Ring Base,Goblin,Dijkstra,78,172.28,4889,150.867
+Medium Ring Base,Goblin,Dijkstra,79,172.28,4889,152.513
+Medium Ring Base,Goblin,Dijkstra,80,172.28,4889,162.81
+Medium Ring Base,Goblin,Dijkstra,81,172.28,4889,162.773
+Medium Ring Base,Goblin,Dijkstra,82,172.28,4889,180.702
+Medium Ring Base,Goblin,Dijkstra,83,172.28,4889,160.301
+Medium Ring Base,Goblin,Dijkstra,84,172.28,4889,156.026
+Medium Ring Base,Goblin,Dijkstra,85,172.28,4889,156.615
+Medium Ring Base,Goblin,Dijkstra,86,172.28,4889,151.282
+Medium Ring Base,Goblin,Dijkstra,87,172.28,4889,148.568
+Medium Ring Base,Goblin,Dijkstra,88,172.28,4889,150.778
+Medium Ring Base,Goblin,Dijkstra,89,172.28,4889,149.237
+Medium Ring Base,Goblin,Dijkstra,90,172.28,4889,146.278
+Medium Ring Base,Goblin,Dijkstra,91,172.28,4889,147.329
+Medium Ring Base,Goblin,Dijkstra,92,172.28,4889,152.355
+Medium Ring Base,Goblin,Dijkstra,93,172.28,4889,150.712
+Medium Ring Base,Goblin,Dijkstra,94,172.28,4889,146.408
+Medium Ring Base,Goblin,Dijkstra,95,172.28,4889,147.028
+Medium Ring Base,Goblin,Dijkstra,96,172.28,4889,149.036
+Medium Ring Base,Goblin,Dijkstra,97,172.28,4889,149.35
+Medium Ring Base,Goblin,Dijkstra,98,172.28,4889,148.529
+Medium Ring Base,Goblin,Dijkstra,99,172.28,4889,162.174
+Medium Ring Base,Goblin,Dijkstra,100,172.28,4889,166.293
+Medium Ring Base,Goblin,A*,1,172.28,2004,113.24
+Medium Ring Base,Goblin,A*,2,172.28,2004,98.568
+Medium Ring Base,Goblin,A*,3,172.28,2004,99.849
+Medium Ring Base,Goblin,A*,4,172.28,2004,100.529
+Medium Ring Base,Goblin,A*,5,172.28,2004,98.705
+Medium Ring Base,Goblin,A*,6,172.28,2004,99.548
+Medium Ring Base,Goblin,A*,7,172.28,2004,98.45
+Medium Ring Base,Goblin,A*,8,172.28,2004,99.37
+Medium Ring Base,Goblin,A*,9,172.28,2004,103.36
+Medium Ring Base,Goblin,A*,10,172.28,2004,100.052
+Medium Ring Base,Goblin,A*,11,172.28,2004,103.603
+Medium Ring Base,Goblin,A*,12,172.28,2004,97.661
+Medium Ring Base,Goblin,A*,13,172.28,2004,101.172
+Medium Ring Base,Goblin,A*,14,172.28,2004,100.363
+Medium Ring Base,Goblin,A*,15,172.28,2004,100.447
+Medium Ring Base,Goblin,A*,16,172.28,2004,98.59
+Medium Ring Base,Goblin,A*,17,172.28,2004,105.034
+Medium Ring Base,Goblin,A*,18,172.28,2004,101.247
+Medium Ring Base,Goblin,A*,19,172.28,2004,102.748
+Medium Ring Base,Goblin,A*,20,172.28,2004,99.531
+Medium Ring Base,Goblin,A*,21,172.28,2004,98.52
+Medium Ring Base,Goblin,A*,22,172.28,2004,99.434
+Medium Ring Base,Goblin,A*,23,172.28,2004,97.436
+Medium Ring Base,Goblin,A*,24,172.28,2004,135.682
+Medium Ring Base,Goblin,A*,25,172.28,2004,103.796
+Medium Ring Base,Goblin,A*,26,172.28,2004,100.368
+Medium Ring Base,Goblin,A*,27,172.28,2004,100.97
+Medium Ring Base,Goblin,A*,28,172.28,2004,104.178
+Medium Ring Base,Goblin,A*,29,172.28,2004,102.882
+Medium Ring Base,Goblin,A*,30,172.28,2004,100.959
+Medium Ring Base,Goblin,A*,31,172.28,2004,102.128
+Medium Ring Base,Goblin,A*,32,172.28,2004,102.007
+Medium Ring Base,Goblin,A*,33,172.28,2004,98.586
+Medium Ring Base,Goblin,A*,34,172.28,2004,98.29
+Medium Ring Base,Goblin,A*,35,172.28,2004,102.614
+Medium Ring Base,Goblin,A*,36,172.28,2004,100.184
+Medium Ring Base,Goblin,A*,37,172.28,2004,100.733
+Medium Ring Base,Goblin,A*,38,172.28,2004,103.007
+Medium Ring Base,Goblin,A*,39,172.28,2004,99.331
+Medium Ring Base,Goblin,A*,40,172.28,2004,100.284
+Medium Ring Base,Goblin,A*,41,172.28,2004,102.504
+Medium Ring Base,Goblin,A*,42,172.28,2004,132.928
+Medium Ring Base,Goblin,A*,43,172.28,2004,125.442
+Medium Ring Base,Goblin,A*,44,172.28,2004,129.486
+Medium Ring Base,Goblin,A*,45,172.28,2004,116.659
+Medium Ring Base,Goblin,A*,46,172.28,2004,126.576
+Medium Ring Base,Goblin,A*,47,172.28,2004,120.049
+Medium Ring Base,Goblin,A*,48,172.28,2004,117.426
+Medium Ring Base,Goblin,A*,49,172.28,2004,110.506
+Medium Ring Base,Goblin,A*,50,172.28,2004,109.888
+Medium Ring Base,Goblin,A*,51,172.28,2004,115.657
+Medium Ring Base,Goblin,A*,52,172.28,2004,115.264
+Medium Ring Base,Goblin,A*,53,172.28,2004,110.993
+Medium Ring Base,Goblin,A*,54,172.28,2004,116.197
+Medium Ring Base,Goblin,A*,55,172.28,2004,114.349
+Medium Ring Base,Goblin,A*,56,172.28,2004,109.743
+Medium Ring Base,Goblin,A*,57,172.28,2004,118.24
+Medium Ring Base,Goblin,A*,58,172.28,2004,108.437
+Medium Ring Base,Goblin,A*,59,172.28,2004,116.781
+Medium Ring Base,Goblin,A*,60,172.28,2004,107.101
+Medium Ring Base,Goblin,A*,61,172.28,2004,108.926
+Medium Ring Base,Goblin,A*,62,172.28,2004,102.687
+Medium Ring Base,Goblin,A*,63,172.28,2004,102.134
+Medium Ring Base,Goblin,A*,64,172.28,2004,102.922
+Medium Ring Base,Goblin,A*,65,172.28,2004,112.914
+Medium Ring Base,Goblin,A*,66,172.28,2004,111.213
+Medium Ring Base,Goblin,A*,67,172.28,2004,132.921
+Medium Ring Base,Goblin,A*,68,172.28,2004,114.437
+Medium Ring Base,Goblin,A*,69,172.28,2004,117.906
+Medium Ring Base,Goblin,A*,70,172.28,2004,113.42
+Medium Ring Base,Goblin,A*,71,172.28,2004,118.391
+Medium Ring Base,Goblin,A*,72,172.28,2004,108.603
+Medium Ring Base,Goblin,A*,73,172.28,2004,103.931
+Medium Ring Base,Goblin,A*,74,172.28,2004,121.257
+Medium Ring Base,Goblin,A*,75,172.28,2004,120.704
+Medium Ring Base,Goblin,A*,76,172.28,2004,100.376
+Medium Ring Base,Goblin,A*,77,172.28,2004,102.12
+Medium Ring Base,Goblin,A*,78,172.28,2004,104.192
+Medium Ring Base,Goblin,A*,79,172.28,2004,101.991
+Medium Ring Base,Goblin,A*,80,172.28,2004,100.141
+Medium Ring Base,Goblin,A*,81,172.28,2004,99.976
+Medium Ring Base,Goblin,A*,82,172.28,2004,98.7
+Medium Ring Base,Goblin,A*,83,172.28,2004,101.557
+Medium Ring Base,Goblin,A*,84,172.28,2004,111.859
+Medium Ring Base,Goblin,A*,85,172.28,2004,110.747
+Medium Ring Base,Goblin,A*,86,172.28,2004,107.128
+Medium Ring Base,Goblin,A*,87,172.28,2004,107.681
+Medium Ring Base,Goblin,A*,88,172.28,2004,103.582
+Medium Ring Base,Goblin,A*,89,172.28,2004,101.175
+Medium Ring Base,Goblin,A*,90,172.28,2004,101.258
+Medium Ring Base,Goblin,A*,91,172.28,2004,112.118
+Medium Ring Base,Goblin,A*,92,172.28,2004,104.244
+Medium Ring Base,Goblin,A*,93,172.28,2004,100.162
+Medium Ring Base,Goblin,A*,94,172.28,2004,102.864
+Medium Ring Base,Goblin,A*,95,172.28,2004,102.599
+Medium Ring Base,Goblin,A*,96,172.28,2004,103.22
+Medium Ring Base,Goblin,A*,97,172.28,2004,101.339
+Medium Ring Base,Goblin,A*,98,172.28,2004,100.745
+Medium Ring Base,Goblin,A*,99,172.28,2004,101.27
+Medium Ring Base,Goblin,A*,100,172.28,2004,102.701
+Complex War Base,Barbarian,Dijkstra,1,792.3819999999998,7738,205.186
+Complex War Base,Barbarian,Dijkstra,2,792.3819999999998,7738,199.415
+Complex War Base,Barbarian,Dijkstra,3,792.3819999999998,7738,206.013
+Complex War Base,Barbarian,Dijkstra,4,792.3819999999998,7738,200.392
+Complex War Base,Barbarian,Dijkstra,5,792.3819999999998,7738,196.111
+Complex War Base,Barbarian,Dijkstra,6,792.3819999999998,7738,198.144
+Complex War Base,Barbarian,Dijkstra,7,792.3819999999998,7738,200.906
+Complex War Base,Barbarian,Dijkstra,8,792.3819999999998,7738,193.302
+Complex War Base,Barbarian,Dijkstra,9,792.3819999999998,7738,193.212
+Complex War Base,Barbarian,Dijkstra,10,792.3819999999998,7738,206.08
+Complex War Base,Barbarian,Dijkstra,11,792.3819999999998,7738,193.448
+Complex War Base,Barbarian,Dijkstra,12,792.3819999999998,7738,194.756
+Complex War Base,Barbarian,Dijkstra,13,792.3819999999998,7738,189.553
+Complex War Base,Barbarian,Dijkstra,14,792.3819999999998,7738,188.028
+Complex War Base,Barbarian,Dijkstra,15,792.3819999999998,7738,198.737
+Complex War Base,Barbarian,Dijkstra,16,792.3819999999998,7738,206.659
+Complex War Base,Barbarian,Dijkstra,17,792.3819999999998,7738,201.398
+Complex War Base,Barbarian,Dijkstra,18,792.3819999999998,7738,186.738
+Complex War Base,Barbarian,Dijkstra,19,792.3819999999998,7738,188.613
+Complex War Base,Barbarian,Dijkstra,20,792.3819999999998,7738,194.575
+Complex War Base,Barbarian,Dijkstra,21,792.3819999999998,7738,200.14
+Complex War Base,Barbarian,Dijkstra,22,792.3819999999998,7738,189.123
+Complex War Base,Barbarian,Dijkstra,23,792.3819999999998,7738,196.758
+Complex War Base,Barbarian,Dijkstra,24,792.3819999999998,7738,183.852
+Complex War Base,Barbarian,Dijkstra,25,792.3819999999998,7738,193.215
+Complex War Base,Barbarian,Dijkstra,26,792.3819999999998,7738,189.908
+Complex War Base,Barbarian,Dijkstra,27,792.3819999999998,7738,187.204
+Complex War Base,Barbarian,Dijkstra,28,792.3819999999998,7738,192.062
+Complex War Base,Barbarian,Dijkstra,29,792.3819999999998,7738,184.483
+Complex War Base,Barbarian,Dijkstra,30,792.3819999999998,7738,188.293
+Complex War Base,Barbarian,Dijkstra,31,792.3819999999998,7738,192.468
+Complex War Base,Barbarian,Dijkstra,32,792.3819999999998,7738,207.636
+Complex War Base,Barbarian,Dijkstra,33,792.3819999999998,7738,204.238
+Complex War Base,Barbarian,Dijkstra,34,792.3819999999998,7738,225.19
+Complex War Base,Barbarian,Dijkstra,35,792.3819999999998,7738,184.663
+Complex War Base,Barbarian,Dijkstra,36,792.3819999999998,7738,186.924
+Complex War Base,Barbarian,Dijkstra,37,792.3819999999998,7738,190.531
+Complex War Base,Barbarian,Dijkstra,38,792.3819999999998,7738,186.417
+Complex War Base,Barbarian,Dijkstra,39,792.3819999999998,7738,185.579
+Complex War Base,Barbarian,Dijkstra,40,792.3819999999998,7738,185.396
+Complex War Base,Barbarian,Dijkstra,41,792.3819999999998,7738,252.677
+Complex War Base,Barbarian,Dijkstra,42,792.3819999999998,7738,184.483
+Complex War Base,Barbarian,Dijkstra,43,792.3819999999998,7738,188.592
+Complex War Base,Barbarian,Dijkstra,44,792.3819999999998,7738,186.026
+Complex War Base,Barbarian,Dijkstra,45,792.3819999999998,7738,222.712
+Complex War Base,Barbarian,Dijkstra,46,792.3819999999998,7738,191.988
+Complex War Base,Barbarian,Dijkstra,47,792.3819999999998,7738,202.871
+Complex War Base,Barbarian,Dijkstra,48,792.3819999999998,7738,215.587
+Complex War Base,Barbarian,Dijkstra,49,792.3819999999998,7738,185.944
+Complex War Base,Barbarian,Dijkstra,50,792.3819999999998,7738,183.595
+Complex War Base,Barbarian,Dijkstra,51,792.3819999999998,7738,190.426
+Complex War Base,Barbarian,Dijkstra,52,792.3819999999998,7738,186.484
+Complex War Base,Barbarian,Dijkstra,53,792.3819999999998,7738,190.54
+Complex War Base,Barbarian,Dijkstra,54,792.3819999999998,7738,206.826
+Complex War Base,Barbarian,Dijkstra,55,792.3819999999998,7738,181.239
+Complex War Base,Barbarian,Dijkstra,56,792.3819999999998,7738,185.48
+Complex War Base,Barbarian,Dijkstra,57,792.3819999999998,7738,210.445
+Complex War Base,Barbarian,Dijkstra,58,792.3819999999998,7738,189.712
+Complex War Base,Barbarian,Dijkstra,59,792.3819999999998,7738,188.672
+Complex War Base,Barbarian,Dijkstra,60,792.3819999999998,7738,185.208
+Complex War Base,Barbarian,Dijkstra,61,792.3819999999998,7738,191.672
+Complex War Base,Barbarian,Dijkstra,62,792.3819999999998,7738,192.673
+Complex War Base,Barbarian,Dijkstra,63,792.3819999999998,7738,185.593
+Complex War Base,Barbarian,Dijkstra,64,792.3819999999998,7738,185.507
+Complex War Base,Barbarian,Dijkstra,65,792.3819999999998,7738,185.96
+Complex War Base,Barbarian,Dijkstra,66,792.3819999999998,7738,184.171
+Complex War Base,Barbarian,Dijkstra,67,792.3819999999998,7738,192.767
+Complex War Base,Barbarian,Dijkstra,68,792.3819999999998,7738,193.159
+Complex War Base,Barbarian,Dijkstra,69,792.3819999999998,7738,190.617
+Complex War Base,Barbarian,Dijkstra,70,792.3819999999998,7738,189.763
+Complex War Base,Barbarian,Dijkstra,71,792.3819999999998,7738,189.862
+Complex War Base,Barbarian,Dijkstra,72,792.3819999999998,7738,187.238
+Complex War Base,Barbarian,Dijkstra,73,792.3819999999998,7738,197.275
+Complex War Base,Barbarian,Dijkstra,74,792.3819999999998,7738,185.201
+Complex War Base,Barbarian,Dijkstra,75,792.3819999999998,7738,181.703
+Complex War Base,Barbarian,Dijkstra,76,792.3819999999998,7738,186.213
+Complex War Base,Barbarian,Dijkstra,77,792.3819999999998,7738,187.803
+Complex War Base,Barbarian,Dijkstra,78,792.3819999999998,7738,196.032
+Complex War Base,Barbarian,Dijkstra,79,792.3819999999998,7738,199.418
+Complex War Base,Barbarian,Dijkstra,80,792.3819999999998,7738,186.355
+Complex War Base,Barbarian,Dijkstra,81,792.3819999999998,7738,187.631
+Complex War Base,Barbarian,Dijkstra,82,792.3819999999998,7738,183.435
+Complex War Base,Barbarian,Dijkstra,83,792.3819999999998,7738,185.804
+Complex War Base,Barbarian,Dijkstra,84,792.3819999999998,7738,194.456
+Complex War Base,Barbarian,Dijkstra,85,792.3819999999998,7738,206.503
+Complex War Base,Barbarian,Dijkstra,86,792.3819999999998,7738,186.96
+Complex War Base,Barbarian,Dijkstra,87,792.3819999999998,7738,187.794
+Complex War Base,Barbarian,Dijkstra,88,792.3819999999998,7738,184.549
+Complex War Base,Barbarian,Dijkstra,89,792.3819999999998,7738,192.838
+Complex War Base,Barbarian,Dijkstra,90,792.3819999999998,7738,212.18
+Complex War Base,Barbarian,Dijkstra,91,792.3819999999998,7738,191.775
+Complex War Base,Barbarian,Dijkstra,92,792.3819999999998,7738,184.337
+Complex War Base,Barbarian,Dijkstra,93,792.3819999999998,7738,194.536
+Complex War Base,Barbarian,Dijkstra,94,792.3819999999998,7738,187.643
+Complex War Base,Barbarian,Dijkstra,95,792.3819999999998,7738,187.494
+Complex War Base,Barbarian,Dijkstra,96,792.3819999999998,7738,203.024
+Complex War Base,Barbarian,Dijkstra,97,792.3819999999998,7738,204.421
+Complex War Base,Barbarian,Dijkstra,98,792.3819999999998,7738,186.414
+Complex War Base,Barbarian,Dijkstra,99,792.3819999999998,7738,220.958
+Complex War Base,Barbarian,Dijkstra,100,792.3819999999998,7738,211.155
+Complex War Base,Barbarian,A*,1,792.3819999999998,5658,174.808
+Complex War Base,Barbarian,A*,2,792.3819999999998,5658,154.001
+Complex War Base,Barbarian,A*,3,792.3819999999998,5658,165.12
+Complex War Base,Barbarian,A*,4,792.3819999999998,5658,159.019
+Complex War Base,Barbarian,A*,5,792.3819999999998,5658,170.404
+Complex War Base,Barbarian,A*,6,792.3819999999998,5658,164.904
+Complex War Base,Barbarian,A*,7,792.3819999999998,5658,159.362
+Complex War Base,Barbarian,A*,8,792.3819999999998,5658,152.502
+Complex War Base,Barbarian,A*,9,792.3819999999998,5658,159.235
+Complex War Base,Barbarian,A*,10,792.3819999999998,5658,156.415
+Complex War Base,Barbarian,A*,11,792.3819999999998,5658,171.724
+Complex War Base,Barbarian,A*,12,792.3819999999998,5658,163.664
+Complex War Base,Barbarian,A*,13,792.3819999999998,5658,173.451
+Complex War Base,Barbarian,A*,14,792.3819999999998,5658,152.04
+Complex War Base,Barbarian,A*,15,792.3819999999998,5658,156.415
+Complex War Base,Barbarian,A*,16,792.3819999999998,5658,154.502
+Complex War Base,Barbarian,A*,17,792.3819999999998,5658,157.071
+Complex War Base,Barbarian,A*,18,792.3819999999998,5658,153.631
+Complex War Base,Barbarian,A*,19,792.3819999999998,5658,162.739
+Complex War Base,Barbarian,A*,20,792.3819999999998,5658,154.336
+Complex War Base,Barbarian,A*,21,792.3819999999998,5658,153.628
+Complex War Base,Barbarian,A*,22,792.3819999999998,5658,152.191
+Complex War Base,Barbarian,A*,23,792.3819999999998,5658,166.313
+Complex War Base,Barbarian,A*,24,792.3819999999998,5658,165.851
+Complex War Base,Barbarian,A*,25,792.3819999999998,5658,155.143
+Complex War Base,Barbarian,A*,26,792.3819999999998,5658,153.935
+Complex War Base,Barbarian,A*,27,792.3819999999998,5658,157.831
+Complex War Base,Barbarian,A*,28,792.3819999999998,5658,157.643
+Complex War Base,Barbarian,A*,29,792.3819999999998,5658,160.308
+Complex War Base,Barbarian,A*,30,792.3819999999998,5658,169.151
+Complex War Base,Barbarian,A*,31,792.3819999999998,5658,152.167
+Complex War Base,Barbarian,A*,32,792.3819999999998,5658,154.595
+Complex War Base,Barbarian,A*,33,792.3819999999998,5658,161.229
+Complex War Base,Barbarian,A*,34,792.3819999999998,5658,183.634
+Complex War Base,Barbarian,A*,35,792.3819999999998,5658,152.599
+Complex War Base,Barbarian,A*,36,792.3819999999998,5658,165.793
+Complex War Base,Barbarian,A*,37,792.3819999999998,5658,157.869
+Complex War Base,Barbarian,A*,38,792.3819999999998,5658,157.19
+Complex War Base,Barbarian,A*,39,792.3819999999998,5658,172.633
+Complex War Base,Barbarian,A*,40,792.3819999999998,5658,155.714
+Complex War Base,Barbarian,A*,41,792.3819999999998,5658,160.291
+Complex War Base,Barbarian,A*,42,792.3819999999998,5658,182.122
+Complex War Base,Barbarian,A*,43,792.3819999999998,5658,159.719
+Complex War Base,Barbarian,A*,44,792.3819999999998,5658,155.704
+Complex War Base,Barbarian,A*,45,792.3819999999998,5658,173.836
+Complex War Base,Barbarian,A*,46,792.3819999999998,5658,157.113
+Complex War Base,Barbarian,A*,47,792.3819999999998,5658,155.776
+Complex War Base,Barbarian,A*,48,792.3819999999998,5658,159.762
+Complex War Base,Barbarian,A*,49,792.3819999999998,5658,156.354
+Complex War Base,Barbarian,A*,50,792.3819999999998,5658,192.288
+Complex War Base,Barbarian,A*,51,792.3819999999998,5658,157.474
+Complex War Base,Barbarian,A*,52,792.3819999999998,5658,156.916
+Complex War Base,Barbarian,A*,53,792.3819999999998,5658,162.583
+Complex War Base,Barbarian,A*,54,792.3819999999998,5658,164.416
+Complex War Base,Barbarian,A*,55,792.3819999999998,5658,157.752
+Complex War Base,Barbarian,A*,56,792.3819999999998,5658,159.161
+Complex War Base,Barbarian,A*,57,792.3819999999998,5658,154.462
+Complex War Base,Barbarian,A*,58,792.3819999999998,5658,155.129
+Complex War Base,Barbarian,A*,59,792.3819999999998,5658,173.836
+Complex War Base,Barbarian,A*,60,792.3819999999998,5658,178.103
+Complex War Base,Barbarian,A*,61,792.3819999999998,5658,159.392
+Complex War Base,Barbarian,A*,62,792.3819999999998,5658,158.363
+Complex War Base,Barbarian,A*,63,792.3819999999998,5658,159.368
+Complex War Base,Barbarian,A*,64,792.3819999999998,5658,153.446
+Complex War Base,Barbarian,A*,65,792.3819999999998,5658,154.525
+Complex War Base,Barbarian,A*,66,792.3819999999998,5658,155.731
+Complex War Base,Barbarian,A*,67,792.3819999999998,5658,160.423
+Complex War Base,Barbarian,A*,68,792.3819999999998,5658,157.983
+Complex War Base,Barbarian,A*,69,792.3819999999998,5658,197.24
+Complex War Base,Barbarian,A*,70,792.3819999999998,5658,159.897
+Complex War Base,Barbarian,A*,71,792.3819999999998,5658,170.191
+Complex War Base,Barbarian,A*,72,792.3819999999998,5658,162.231
+Complex War Base,Barbarian,A*,73,792.3819999999998,5658,162.646
+Complex War Base,Barbarian,A*,74,792.3819999999998,5658,153.17
+Complex War Base,Barbarian,A*,75,792.3819999999998,5658,153.821
+Complex War Base,Barbarian,A*,76,792.3819999999998,5658,157.131
+Complex War Base,Barbarian,A*,77,792.3819999999998,5658,158.274
+Complex War Base,Barbarian,A*,78,792.3819999999998,5658,153.516
+Complex War Base,Barbarian,A*,79,792.3819999999998,5658,163.448
+Complex War Base,Barbarian,A*,80,792.3819999999998,5658,154.89
+Complex War Base,Barbarian,A*,81,792.3819999999998,5658,158.237
+Complex War Base,Barbarian,A*,82,792.3819999999998,5658,155.712
+Complex War Base,Barbarian,A*,83,792.3819999999998,5658,154.751
+Complex War Base,Barbarian,A*,84,792.3819999999998,5658,152.607
+Complex War Base,Barbarian,A*,85,792.3819999999998,5658,159.753
+Complex War Base,Barbarian,A*,86,792.3819999999998,5658,155.907
+Complex War Base,Barbarian,A*,87,792.3819999999998,5658,157.211
+Complex War Base,Barbarian,A*,88,792.3819999999998,5658,155.417
+Complex War Base,Barbarian,A*,89,792.3819999999998,5658,164.49
+Complex War Base,Barbarian,A*,90,792.3819999999998,5658,171.803
+Complex War Base,Barbarian,A*,91,792.3819999999998,5658,155.655
+Complex War Base,Barbarian,A*,92,792.3819999999998,5658,175.216
+Complex War Base,Barbarian,A*,93,792.3819999999998,5658,163.45
+Complex War Base,Barbarian,A*,94,792.3819999999998,5658,163.538
+Complex War Base,Barbarian,A*,95,792.3819999999998,5658,152.861
+Complex War Base,Barbarian,A*,96,792.3819999999998,5658,159.22
+Complex War Base,Barbarian,A*,97,792.3819999999998,5658,157.636
+Complex War Base,Barbarian,A*,98,792.3819999999998,5658,156.8
+Complex War Base,Barbarian,A*,99,792.3819999999998,5658,161.454
+Complex War Base,Barbarian,A*,100,792.3819999999998,5658,155.451
+Complex War Base,Giant,Dijkstra,1,818.0380000000001,8855,247.751
+Complex War Base,Giant,Dijkstra,2,818.0380000000001,8855,227.168
+Complex War Base,Giant,Dijkstra,3,818.0380000000001,8855,260.936
+Complex War Base,Giant,Dijkstra,4,818.0380000000001,8855,227.955
+Complex War Base,Giant,Dijkstra,5,818.0380000000001,8855,239.095
+Complex War Base,Giant,Dijkstra,6,818.0380000000001,8855,240.152
+Complex War Base,Giant,Dijkstra,7,818.0380000000001,8855,234.099
+Complex War Base,Giant,Dijkstra,8,818.0380000000001,8855,245.267
+Complex War Base,Giant,Dijkstra,9,818.0380000000001,8855,231.717
+Complex War Base,Giant,Dijkstra,10,818.0380000000001,8855,224.679
+Complex War Base,Giant,Dijkstra,11,818.0380000000001,8855,234.498
+Complex War Base,Giant,Dijkstra,12,818.0380000000001,8855,244.241
+Complex War Base,Giant,Dijkstra,13,818.0380000000001,8855,229.049
+Complex War Base,Giant,Dijkstra,14,818.0380000000001,8855,231.934
+Complex War Base,Giant,Dijkstra,15,818.0380000000001,8855,256.074
+Complex War Base,Giant,Dijkstra,16,818.0380000000001,8855,242.511
+Complex War Base,Giant,Dijkstra,17,818.0380000000001,8855,240.242
+Complex War Base,Giant,Dijkstra,18,818.0380000000001,8855,226.35
+Complex War Base,Giant,Dijkstra,19,818.0380000000001,8855,231.408
+Complex War Base,Giant,Dijkstra,20,818.0380000000001,8855,226.834
+Complex War Base,Giant,Dijkstra,21,818.0380000000001,8855,246.527
+Complex War Base,Giant,Dijkstra,22,818.0380000000001,8855,228.627
+Complex War Base,Giant,Dijkstra,23,818.0380000000001,8855,226.958
+Complex War Base,Giant,Dijkstra,24,818.0380000000001,8855,234.673
+Complex War Base,Giant,Dijkstra,25,818.0380000000001,8855,230.847
+Complex War Base,Giant,Dijkstra,26,818.0380000000001,8855,224.872
+Complex War Base,Giant,Dijkstra,27,818.0380000000001,8855,231.365
+Complex War Base,Giant,Dijkstra,28,818.0380000000001,8855,265.246
+Complex War Base,Giant,Dijkstra,29,818.0380000000001,8855,231.753
+Complex War Base,Giant,Dijkstra,30,818.0380000000001,8855,264.559
+Complex War Base,Giant,Dijkstra,31,818.0380000000001,8855,227.789
+Complex War Base,Giant,Dijkstra,32,818.0380000000001,8855,224.909
+Complex War Base,Giant,Dijkstra,33,818.0380000000001,8855,232.032
+Complex War Base,Giant,Dijkstra,34,818.0380000000001,8855,335.708
+Complex War Base,Giant,Dijkstra,35,818.0380000000001,8855,276.231
+Complex War Base,Giant,Dijkstra,36,818.0380000000001,8855,254.124
+Complex War Base,Giant,Dijkstra,37,818.0380000000001,8855,252.425
+Complex War Base,Giant,Dijkstra,38,818.0380000000001,8855,224.972
+Complex War Base,Giant,Dijkstra,39,818.0380000000001,8855,234.863
+Complex War Base,Giant,Dijkstra,40,818.0380000000001,8855,241.367
+Complex War Base,Giant,Dijkstra,41,818.0380000000001,8855,231.726
+Complex War Base,Giant,Dijkstra,42,818.0380000000001,8855,228.313
+Complex War Base,Giant,Dijkstra,43,818.0380000000001,8855,232.772
+Complex War Base,Giant,Dijkstra,44,818.0380000000001,8855,235.131
+Complex War Base,Giant,Dijkstra,45,818.0380000000001,8855,253.313
+Complex War Base,Giant,Dijkstra,46,818.0380000000001,8855,279.205
+Complex War Base,Giant,Dijkstra,47,818.0380000000001,8855,226.343
+Complex War Base,Giant,Dijkstra,48,818.0380000000001,8855,250.971
+Complex War Base,Giant,Dijkstra,49,818.0380000000001,8855,238.786
+Complex War Base,Giant,Dijkstra,50,818.0380000000001,8855,230.421
+Complex War Base,Giant,Dijkstra,51,818.0380000000001,8855,266.031
+Complex War Base,Giant,Dijkstra,52,818.0380000000001,8855,270.98
+Complex War Base,Giant,Dijkstra,53,818.0380000000001,8855,259.65
+Complex War Base,Giant,Dijkstra,54,818.0380000000001,8855,229.951
+Complex War Base,Giant,Dijkstra,55,818.0380000000001,8855,230.17
+Complex War Base,Giant,Dijkstra,56,818.0380000000001,8855,232.567
+Complex War Base,Giant,Dijkstra,57,818.0380000000001,8855,240.489
+Complex War Base,Giant,Dijkstra,58,818.0380000000001,8855,230.23
+Complex War Base,Giant,Dijkstra,59,818.0380000000001,8855,228.824
+Complex War Base,Giant,Dijkstra,60,818.0380000000001,8855,231.935
+Complex War Base,Giant,Dijkstra,61,818.0380000000001,8855,226.967
+Complex War Base,Giant,Dijkstra,62,818.0380000000001,8855,227.512
+Complex War Base,Giant,Dijkstra,63,818.0380000000001,8855,222.978
+Complex War Base,Giant,Dijkstra,64,818.0380000000001,8855,230.339
+Complex War Base,Giant,Dijkstra,65,818.0380000000001,8855,221.474
+Complex War Base,Giant,Dijkstra,66,818.0380000000001,8855,229.167
+Complex War Base,Giant,Dijkstra,67,818.0380000000001,8855,230.136
+Complex War Base,Giant,Dijkstra,68,818.0380000000001,8855,228.243
+Complex War Base,Giant,Dijkstra,69,818.0380000000001,8855,227.612
+Complex War Base,Giant,Dijkstra,70,818.0380000000001,8855,231.044
+Complex War Base,Giant,Dijkstra,71,818.0380000000001,8855,230.042
+Complex War Base,Giant,Dijkstra,72,818.0380000000001,8855,226.995
+Complex War Base,Giant,Dijkstra,73,818.0380000000001,8855,228.204
+Complex War Base,Giant,Dijkstra,74,818.0380000000001,8855,254.433
+Complex War Base,Giant,Dijkstra,75,818.0380000000001,8855,237.708
+Complex War Base,Giant,Dijkstra,76,818.0380000000001,8855,227.145
+Complex War Base,Giant,Dijkstra,77,818.0380000000001,8855,227.497
+Complex War Base,Giant,Dijkstra,78,818.0380000000001,8855,223.835
+Complex War Base,Giant,Dijkstra,79,818.0380000000001,8855,226.511
+Complex War Base,Giant,Dijkstra,80,818.0380000000001,8855,229.037
+Complex War Base,Giant,Dijkstra,81,818.0380000000001,8855,227.159
+Complex War Base,Giant,Dijkstra,82,818.0380000000001,8855,243.992
+Complex War Base,Giant,Dijkstra,83,818.0380000000001,8855,227.228
+Complex War Base,Giant,Dijkstra,84,818.0380000000001,8855,246.616
+Complex War Base,Giant,Dijkstra,85,818.0380000000001,8855,223.939
+Complex War Base,Giant,Dijkstra,86,818.0380000000001,8855,226.174
+Complex War Base,Giant,Dijkstra,87,818.0380000000001,8855,229.25
+Complex War Base,Giant,Dijkstra,88,818.0380000000001,8855,231.262
+Complex War Base,Giant,Dijkstra,89,818.0380000000001,8855,229.732
+Complex War Base,Giant,Dijkstra,90,818.0380000000001,8855,236.02
+Complex War Base,Giant,Dijkstra,91,818.0380000000001,8855,255.099
+Complex War Base,Giant,Dijkstra,92,818.0380000000001,8855,228.414
+Complex War Base,Giant,Dijkstra,93,818.0380000000001,8855,230.826
+Complex War Base,Giant,Dijkstra,94,818.0380000000001,8855,223.249
+Complex War Base,Giant,Dijkstra,95,818.0380000000001,8855,276.042
+Complex War Base,Giant,Dijkstra,96,818.0380000000001,8855,260.668
+Complex War Base,Giant,Dijkstra,97,818.0380000000001,8855,281.297
+Complex War Base,Giant,Dijkstra,98,818.0380000000001,8855,225.705
+Complex War Base,Giant,Dijkstra,99,818.0380000000001,8855,268.794
+Complex War Base,Giant,Dijkstra,100,818.0380000000001,8855,288.106
+Complex War Base,Giant,A*,1,818.0380000000001,5812,210.177
+Complex War Base,Giant,A*,2,818.0380000000001,5812,202.415
+Complex War Base,Giant,A*,3,818.0380000000001,5812,214.085
+Complex War Base,Giant,A*,4,818.0380000000001,5812,207.438
+Complex War Base,Giant,A*,5,818.0380000000001,5812,194.267
+Complex War Base,Giant,A*,6,818.0380000000001,5812,187.464
+Complex War Base,Giant,A*,7,818.0380000000001,5812,186.486
+Complex War Base,Giant,A*,8,818.0380000000001,5812,179.644
+Complex War Base,Giant,A*,9,818.0380000000001,5812,183.03
+Complex War Base,Giant,A*,10,818.0380000000001,5812,186.314
+Complex War Base,Giant,A*,11,818.0380000000001,5812,192.635
+Complex War Base,Giant,A*,12,818.0380000000001,5812,209.149
+Complex War Base,Giant,A*,13,818.0380000000001,5812,183.33
+Complex War Base,Giant,A*,14,818.0380000000001,5812,184.561
+Complex War Base,Giant,A*,15,818.0380000000001,5812,185.32
+Complex War Base,Giant,A*,16,818.0380000000001,5812,218.916
+Complex War Base,Giant,A*,17,818.0380000000001,5812,214.602
+Complex War Base,Giant,A*,18,818.0380000000001,5812,219.666
+Complex War Base,Giant,A*,19,818.0380000000001,5812,217.613
+Complex War Base,Giant,A*,20,818.0380000000001,5812,201.718
+Complex War Base,Giant,A*,21,818.0380000000001,5812,192.101
+Complex War Base,Giant,A*,22,818.0380000000001,5812,181.566
+Complex War Base,Giant,A*,23,818.0380000000001,5812,186.34
+Complex War Base,Giant,A*,24,818.0380000000001,5812,230.981
+Complex War Base,Giant,A*,25,818.0380000000001,5812,183.825
+Complex War Base,Giant,A*,26,818.0380000000001,5812,195.83
+Complex War Base,Giant,A*,27,818.0380000000001,5812,194.468
+Complex War Base,Giant,A*,28,818.0380000000001,5812,211.878
+Complex War Base,Giant,A*,29,818.0380000000001,5812,201.884
+Complex War Base,Giant,A*,30,818.0380000000001,5812,212.919
+Complex War Base,Giant,A*,31,818.0380000000001,5812,183.284
+Complex War Base,Giant,A*,32,818.0380000000001,5812,186.875
+Complex War Base,Giant,A*,33,818.0380000000001,5812,182.022
+Complex War Base,Giant,A*,34,818.0380000000001,5812,185.242
+Complex War Base,Giant,A*,35,818.0380000000001,5812,183.255
+Complex War Base,Giant,A*,36,818.0380000000001,5812,188.49
+Complex War Base,Giant,A*,37,818.0380000000001,5812,183.949
+Complex War Base,Giant,A*,38,818.0380000000001,5812,185.382
+Complex War Base,Giant,A*,39,818.0380000000001,5812,178.737
+Complex War Base,Giant,A*,40,818.0380000000001,5812,182.704
+Complex War Base,Giant,A*,41,818.0380000000001,5812,185.313
+Complex War Base,Giant,A*,42,818.0380000000001,5812,183.225
+Complex War Base,Giant,A*,43,818.0380000000001,5812,182.054
+Complex War Base,Giant,A*,44,818.0380000000001,5812,178.346
+Complex War Base,Giant,A*,45,818.0380000000001,5812,183.264
+Complex War Base,Giant,A*,46,818.0380000000001,5812,193.602
+Complex War Base,Giant,A*,47,818.0380000000001,5812,199.897
+Complex War Base,Giant,A*,48,818.0380000000001,5812,180.138
+Complex War Base,Giant,A*,49,818.0380000000001,5812,194.453
+Complex War Base,Giant,A*,50,818.0380000000001,5812,184.625
+Complex War Base,Giant,A*,51,818.0380000000001,5812,183.663
+Complex War Base,Giant,A*,52,818.0380000000001,5812,182.095
+Complex War Base,Giant,A*,53,818.0380000000001,5812,182.427
+Complex War Base,Giant,A*,54,818.0380000000001,5812,182.035
+Complex War Base,Giant,A*,55,818.0380000000001,5812,182.557
+Complex War Base,Giant,A*,56,818.0380000000001,5812,181.646
+Complex War Base,Giant,A*,57,818.0380000000001,5812,194.353
+Complex War Base,Giant,A*,58,818.0380000000001,5812,183.713
+Complex War Base,Giant,A*,59,818.0380000000001,5812,183.39
+Complex War Base,Giant,A*,60,818.0380000000001,5812,187.522
+Complex War Base,Giant,A*,61,818.0380000000001,5812,184.555
+Complex War Base,Giant,A*,62,818.0380000000001,5812,185.756
+Complex War Base,Giant,A*,63,818.0380000000001,5812,204.078
+Complex War Base,Giant,A*,64,818.0380000000001,5812,195.703
+Complex War Base,Giant,A*,65,818.0380000000001,5812,268.37
+Complex War Base,Giant,A*,66,818.0380000000001,5812,193.24
+Complex War Base,Giant,A*,67,818.0380000000001,5812,183.45
+Complex War Base,Giant,A*,68,818.0380000000001,5812,209.399
+Complex War Base,Giant,A*,69,818.0380000000001,5812,200.42
+Complex War Base,Giant,A*,70,818.0380000000001,5812,203.787
+Complex War Base,Giant,A*,71,818.0380000000001,5812,186.336
+Complex War Base,Giant,A*,72,818.0380000000001,5812,190.545
+Complex War Base,Giant,A*,73,818.0380000000001,5812,193.727
+Complex War Base,Giant,A*,74,818.0380000000001,5812,180.576
+Complex War Base,Giant,A*,75,818.0380000000001,5812,189.069
+Complex War Base,Giant,A*,76,818.0380000000001,5812,193.6
+Complex War Base,Giant,A*,77,818.0380000000001,5812,180.866
+Complex War Base,Giant,A*,78,818.0380000000001,5812,191.173
+Complex War Base,Giant,A*,79,818.0380000000001,5812,181.457
+Complex War Base,Giant,A*,80,818.0380000000001,5812,185.086
+Complex War Base,Giant,A*,81,818.0380000000001,5812,183.79
+Complex War Base,Giant,A*,82,818.0380000000001,5812,180.326
+Complex War Base,Giant,A*,83,818.0380000000001,5812,182.204
+Complex War Base,Giant,A*,84,818.0380000000001,5812,184.982
+Complex War Base,Giant,A*,85,818.0380000000001,5812,207.314
+Complex War Base,Giant,A*,86,818.0380000000001,5812,181.905
+Complex War Base,Giant,A*,87,818.0380000000001,5812,185.775
+Complex War Base,Giant,A*,88,818.0380000000001,5812,200.842
+Complex War Base,Giant,A*,89,818.0380000000001,5812,184.154
+Complex War Base,Giant,A*,90,818.0380000000001,5812,182.995
+Complex War Base,Giant,A*,91,818.0380000000001,5812,183.297
+Complex War Base,Giant,A*,92,818.0380000000001,5812,183.907
+Complex War Base,Giant,A*,93,818.0380000000001,5812,183.179
+Complex War Base,Giant,A*,94,818.0380000000001,5812,179.727
+Complex War Base,Giant,A*,95,818.0380000000001,5812,194.131
+Complex War Base,Giant,A*,96,818.0380000000001,5812,192.121
+Complex War Base,Giant,A*,97,818.0380000000001,5812,193.412
+Complex War Base,Giant,A*,98,818.0380000000001,5812,184.007
+Complex War Base,Giant,A*,99,818.0380000000001,5812,179.918
+Complex War Base,Giant,A*,100,818.0380000000001,5812,180.464
+Complex War Base,Goblin,Dijkstra,1,773.592,8764,238.036
+Complex War Base,Goblin,Dijkstra,2,773.592,8764,222.62
+Complex War Base,Goblin,Dijkstra,3,773.592,8764,224.916
+Complex War Base,Goblin,Dijkstra,4,773.592,8764,230.104
+Complex War Base,Goblin,Dijkstra,5,773.592,8764,248.733
+Complex War Base,Goblin,Dijkstra,6,773.592,8764,249.691
+Complex War Base,Goblin,Dijkstra,7,773.592,8764,226.894
+Complex War Base,Goblin,Dijkstra,8,773.592,8764,229.801
+Complex War Base,Goblin,Dijkstra,9,773.592,8764,234.421
+Complex War Base,Goblin,Dijkstra,10,773.592,8764,245.022
+Complex War Base,Goblin,Dijkstra,11,773.592,8764,222.894
+Complex War Base,Goblin,Dijkstra,12,773.592,8764,224.457
+Complex War Base,Goblin,Dijkstra,13,773.592,8764,230.992
+Complex War Base,Goblin,Dijkstra,14,773.592,8764,223.611
+Complex War Base,Goblin,Dijkstra,15,773.592,8764,237.195
+Complex War Base,Goblin,Dijkstra,16,773.592,8764,223.098
+Complex War Base,Goblin,Dijkstra,17,773.592,8764,225.524
+Complex War Base,Goblin,Dijkstra,18,773.592,8764,223.523
+Complex War Base,Goblin,Dijkstra,19,773.592,8764,258.219
+Complex War Base,Goblin,Dijkstra,20,773.592,8764,224.022
+Complex War Base,Goblin,Dijkstra,21,773.592,8764,228.89
+Complex War Base,Goblin,Dijkstra,22,773.592,8764,230.289
+Complex War Base,Goblin,Dijkstra,23,773.592,8764,224.567
+Complex War Base,Goblin,Dijkstra,24,773.592,8764,263.177
+Complex War Base,Goblin,Dijkstra,25,773.592,8764,221.455
+Complex War Base,Goblin,Dijkstra,26,773.592,8764,249.258
+Complex War Base,Goblin,Dijkstra,27,773.592,8764,225.606
+Complex War Base,Goblin,Dijkstra,28,773.592,8764,236.163
+Complex War Base,Goblin,Dijkstra,29,773.592,8764,225.289
+Complex War Base,Goblin,Dijkstra,30,773.592,8764,255.527
+Complex War Base,Goblin,Dijkstra,31,773.592,8764,226.865
+Complex War Base,Goblin,Dijkstra,32,773.592,8764,221.724
+Complex War Base,Goblin,Dijkstra,33,773.592,8764,283.28
+Complex War Base,Goblin,Dijkstra,34,773.592,8764,251.636
+Complex War Base,Goblin,Dijkstra,35,773.592,8764,229.941
+Complex War Base,Goblin,Dijkstra,36,773.592,8764,229.403
+Complex War Base,Goblin,Dijkstra,37,773.592,8764,244.627
+Complex War Base,Goblin,Dijkstra,38,773.592,8764,257.907
+Complex War Base,Goblin,Dijkstra,39,773.592,8764,240.672
+Complex War Base,Goblin,Dijkstra,40,773.592,8764,228.635
+Complex War Base,Goblin,Dijkstra,41,773.592,8764,247.916
+Complex War Base,Goblin,Dijkstra,42,773.592,8764,250.086
+Complex War Base,Goblin,Dijkstra,43,773.592,8764,247.729
+Complex War Base,Goblin,Dijkstra,44,773.592,8764,233.132
+Complex War Base,Goblin,Dijkstra,45,773.592,8764,223.824
+Complex War Base,Goblin,Dijkstra,46,773.592,8764,247.185
+Complex War Base,Goblin,Dijkstra,47,773.592,8764,249.897
+Complex War Base,Goblin,Dijkstra,48,773.592,8764,240.593
+Complex War Base,Goblin,Dijkstra,49,773.592,8764,245.038
+Complex War Base,Goblin,Dijkstra,50,773.592,8764,251.08
+Complex War Base,Goblin,Dijkstra,51,773.592,8764,241.191
+Complex War Base,Goblin,Dijkstra,52,773.592,8764,239.89
+Complex War Base,Goblin,Dijkstra,53,773.592,8764,265.883
+Complex War Base,Goblin,Dijkstra,54,773.592,8764,237.132
+Complex War Base,Goblin,Dijkstra,55,773.592,8764,249.02
+Complex War Base,Goblin,Dijkstra,56,773.592,8764,244.179
+Complex War Base,Goblin,Dijkstra,57,773.592,8764,256.623
+Complex War Base,Goblin,Dijkstra,58,773.592,8764,235.523
+Complex War Base,Goblin,Dijkstra,59,773.592,8764,259.113
+Complex War Base,Goblin,Dijkstra,60,773.592,8764,232.779
+Complex War Base,Goblin,Dijkstra,61,773.592,8764,233.904
+Complex War Base,Goblin,Dijkstra,62,773.592,8764,223.847
+Complex War Base,Goblin,Dijkstra,63,773.592,8764,233.223
+Complex War Base,Goblin,Dijkstra,64,773.592,8764,240.873
+Complex War Base,Goblin,Dijkstra,65,773.592,8764,236.648
+Complex War Base,Goblin,Dijkstra,66,773.592,8764,230.137
+Complex War Base,Goblin,Dijkstra,67,773.592,8764,226.199
+Complex War Base,Goblin,Dijkstra,68,773.592,8764,225.839
+Complex War Base,Goblin,Dijkstra,69,773.592,8764,224.741
+Complex War Base,Goblin,Dijkstra,70,773.592,8764,232.217
+Complex War Base,Goblin,Dijkstra,71,773.592,8764,224.288
+Complex War Base,Goblin,Dijkstra,72,773.592,8764,230.49
+Complex War Base,Goblin,Dijkstra,73,773.592,8764,225.568
+Complex War Base,Goblin,Dijkstra,74,773.592,8764,225.659
+Complex War Base,Goblin,Dijkstra,75,773.592,8764,231.52
+Complex War Base,Goblin,Dijkstra,76,773.592,8764,226.815
+Complex War Base,Goblin,Dijkstra,77,773.592,8764,237.012
+Complex War Base,Goblin,Dijkstra,78,773.592,8764,229.222
+Complex War Base,Goblin,Dijkstra,79,773.592,8764,226.09
+Complex War Base,Goblin,Dijkstra,80,773.592,8764,237.686
+Complex War Base,Goblin,Dijkstra,81,773.592,8764,224.624
+Complex War Base,Goblin,Dijkstra,82,773.592,8764,225.433
+Complex War Base,Goblin,Dijkstra,83,773.592,8764,227.323
+Complex War Base,Goblin,Dijkstra,84,773.592,8764,227.42
+Complex War Base,Goblin,Dijkstra,85,773.592,8764,239.412
+Complex War Base,Goblin,Dijkstra,86,773.592,8764,237.046
+Complex War Base,Goblin,Dijkstra,87,773.592,8764,239.872
+Complex War Base,Goblin,Dijkstra,88,773.592,8764,224.323
+Complex War Base,Goblin,Dijkstra,89,773.592,8764,229.828
+Complex War Base,Goblin,Dijkstra,90,773.592,8764,226.934
+Complex War Base,Goblin,Dijkstra,91,773.592,8764,225.95
+Complex War Base,Goblin,Dijkstra,92,773.592,8764,226.987
+Complex War Base,Goblin,Dijkstra,93,773.592,8764,231.613
+Complex War Base,Goblin,Dijkstra,94,773.592,8764,229.377
+Complex War Base,Goblin,Dijkstra,95,773.592,8764,241.88
+Complex War Base,Goblin,Dijkstra,96,773.592,8764,246.788
+Complex War Base,Goblin,Dijkstra,97,773.592,8764,243.029
+Complex War Base,Goblin,Dijkstra,98,773.592,8764,275.912
+Complex War Base,Goblin,Dijkstra,99,773.592,8764,229.485
+Complex War Base,Goblin,Dijkstra,100,773.592,8764,233.945
+Complex War Base,Goblin,A*,1,773.592,6036,202.684
+Complex War Base,Goblin,A*,2,773.592,6036,200.914
+Complex War Base,Goblin,A*,3,773.592,6036,185.595
+Complex War Base,Goblin,A*,4,773.592,6036,191.192
+Complex War Base,Goblin,A*,5,773.592,6036,196.749
+Complex War Base,Goblin,A*,6,773.592,6036,184.248
+Complex War Base,Goblin,A*,7,773.592,6036,186.59
+Complex War Base,Goblin,A*,8,773.592,6036,189.545
+Complex War Base,Goblin,A*,9,773.592,6036,191.321
+Complex War Base,Goblin,A*,10,773.592,6036,211.105
+Complex War Base,Goblin,A*,11,773.592,6036,188.694
+Complex War Base,Goblin,A*,12,773.592,6036,182.044
+Complex War Base,Goblin,A*,13,773.592,6036,186.271
+Complex War Base,Goblin,A*,14,773.592,6036,186.739
+Complex War Base,Goblin,A*,15,773.592,6036,184.691
+Complex War Base,Goblin,A*,16,773.592,6036,184.241
+Complex War Base,Goblin,A*,17,773.592,6036,187.032
+Complex War Base,Goblin,A*,18,773.592,6036,184.46
+Complex War Base,Goblin,A*,19,773.592,6036,188.404
+Complex War Base,Goblin,A*,20,773.592,6036,191.223
+Complex War Base,Goblin,A*,21,773.592,6036,211.194
+Complex War Base,Goblin,A*,22,773.592,6036,187.027
+Complex War Base,Goblin,A*,23,773.592,6036,197.369
+Complex War Base,Goblin,A*,24,773.592,6036,184.008
+Complex War Base,Goblin,A*,25,773.592,6036,185.239
+Complex War Base,Goblin,A*,26,773.592,6036,201.617
+Complex War Base,Goblin,A*,27,773.592,6036,185.012
+Complex War Base,Goblin,A*,28,773.592,6036,185.895
+Complex War Base,Goblin,A*,29,773.592,6036,188.955
+Complex War Base,Goblin,A*,30,773.592,6036,191.365
+Complex War Base,Goblin,A*,31,773.592,6036,185.961
+Complex War Base,Goblin,A*,32,773.592,6036,208.902
+Complex War Base,Goblin,A*,33,773.592,6036,193.848
+Complex War Base,Goblin,A*,34,773.592,6036,204.113
+Complex War Base,Goblin,A*,35,773.592,6036,201.7
+Complex War Base,Goblin,A*,36,773.592,6036,189.702
+Complex War Base,Goblin,A*,37,773.592,6036,188.156
+Complex War Base,Goblin,A*,38,773.592,6036,227.285
+Complex War Base,Goblin,A*,39,773.592,6036,185.406
+Complex War Base,Goblin,A*,40,773.592,6036,186.783
+Complex War Base,Goblin,A*,41,773.592,6036,186.543
+Complex War Base,Goblin,A*,42,773.592,6036,180.833
+Complex War Base,Goblin,A*,43,773.592,6036,187.293
+Complex War Base,Goblin,A*,44,773.592,6036,189.578
+Complex War Base,Goblin,A*,45,773.592,6036,190.092
+Complex War Base,Goblin,A*,46,773.592,6036,184.519
+Complex War Base,Goblin,A*,47,773.592,6036,186.272
+Complex War Base,Goblin,A*,48,773.592,6036,189.729
+Complex War Base,Goblin,A*,49,773.592,6036,200.05
+Complex War Base,Goblin,A*,50,773.592,6036,213.141
+Complex War Base,Goblin,A*,51,773.592,6036,181.211
+Complex War Base,Goblin,A*,52,773.592,6036,190.365
+Complex War Base,Goblin,A*,53,773.592,6036,183.615
+Complex War Base,Goblin,A*,54,773.592,6036,214.793
+Complex War Base,Goblin,A*,55,773.592,6036,193.787
+Complex War Base,Goblin,A*,56,773.592,6036,188.178
+Complex War Base,Goblin,A*,57,773.592,6036,189.989
+Complex War Base,Goblin,A*,58,773.592,6036,185.215
+Complex War Base,Goblin,A*,59,773.592,6036,186.586
+Complex War Base,Goblin,A*,60,773.592,6036,190.18
+Complex War Base,Goblin,A*,61,773.592,6036,198.457
+Complex War Base,Goblin,A*,62,773.592,6036,200.916
+Complex War Base,Goblin,A*,63,773.592,6036,196.132
+Complex War Base,Goblin,A*,64,773.592,6036,179.978
+Complex War Base,Goblin,A*,65,773.592,6036,216.929
+Complex War Base,Goblin,A*,66,773.592,6036,190.144
+Complex War Base,Goblin,A*,67,773.592,6036,183.332
+Complex War Base,Goblin,A*,68,773.592,6036,189.33
+Complex War Base,Goblin,A*,69,773.592,6036,191.834
+Complex War Base,Goblin,A*,70,773.592,6036,200.203
+Complex War Base,Goblin,A*,71,773.592,6036,183.999
+Complex War Base,Goblin,A*,72,773.592,6036,212.067
+Complex War Base,Goblin,A*,73,773.592,6036,188.377
+Complex War Base,Goblin,A*,74,773.592,6036,188.759
+Complex War Base,Goblin,A*,75,773.592,6036,187.896
+Complex War Base,Goblin,A*,76,773.592,6036,182.3
+Complex War Base,Goblin,A*,77,773.592,6036,196.107
+Complex War Base,Goblin,A*,78,773.592,6036,198.037
+Complex War Base,Goblin,A*,79,773.592,6036,181.509
+Complex War Base,Goblin,A*,80,773.592,6036,187.61
+Complex War Base,Goblin,A*,81,773.592,6036,200.689
+Complex War Base,Goblin,A*,82,773.592,6036,187.292
+Complex War Base,Goblin,A*,83,773.592,6036,188.428
+Complex War Base,Goblin,A*,84,773.592,6036,186.585
+Complex War Base,Goblin,A*,85,773.592,6036,190.286
+Complex War Base,Goblin,A*,86,773.592,6036,202.109
+Complex War Base,Goblin,A*,87,773.592,6036,190.362
+Complex War Base,Goblin,A*,88,773.592,6036,185.113
+Complex War Base,Goblin,A*,89,773.592,6036,182.362
+Complex War Base,Goblin,A*,90,773.592,6036,192.455
+Complex War Base,Goblin,A*,91,773.592,6036,185.79
+Complex War Base,Goblin,A*,92,773.592,6036,196.43
+Complex War Base,Goblin,A*,93,773.592,6036,200.879
+Complex War Base,Goblin,A*,94,773.592,6036,185.315
+Complex War Base,Goblin,A*,95,773.592,6036,188.996
+Complex War Base,Goblin,A*,96,773.592,6036,184.465
+Complex War Base,Goblin,A*,97,773.592,6036,188.614
+Complex War Base,Goblin,A*,98,773.592,6036,181.169
+Complex War Base,Goblin,A*,99,773.592,6036,186.365
+Complex War Base,Goblin,A*,100,773.592,6036,199.21

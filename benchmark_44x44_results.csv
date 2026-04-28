@@ -1,0 +1,19 @@
+Skenario,Pasukan,Algoritma,Avg Jarak Cost,Avg Node Cek,Avg Waktu (ms)
+Open Map,Barbarian,Dijkstra,184.8,4930,157.299
+Open Map,Barbarian,A*,184.8,590,66.947
+Open Map,Giant,Dijkstra,255.97,8949,236.166
+Open Map,Giant,A*,255.97,449,68.666
+Open Map,Goblin,Dijkstra,251.04,8812,232.824
+Open Map,Goblin,A*,251.04,719,90.496
+Medium Ring Base,Barbarian,Dijkstra,208.76,4346,133.114
+Medium Ring Base,Barbarian,A*,208.76,2099,87.435
+Medium Ring Base,Giant,Dijkstra,231.8,4992,161.113
+Medium Ring Base,Giant,A*,231.8,2306,108.527
+Medium Ring Base,Goblin,Dijkstra,172.28,4889,162.265
+Medium Ring Base,Goblin,A*,172.28,2004,113.834
+Complex War Base,Barbarian,Dijkstra,792.38,7738,200.618
+Complex War Base,Barbarian,A*,792.38,5658,167.436
+Complex War Base,Giant,Dijkstra,818.04,8855,247.526
+Complex War Base,Giant,A*,818.04,5812,193.646
+Complex War Base,Goblin,Dijkstra,773.59,8764,233.152
+Complex War Base,Goblin,A*,773.59,6036,189.568
