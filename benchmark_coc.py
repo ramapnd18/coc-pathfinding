@@ -8,6 +8,9 @@ import io
 import tracemalloc
 import statistics
 
+from algorithms.dijkstra import dijkstra
+from algorithms.astar import astar
+
 # Fix encoding untuk terminal Windows
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 
@@ -96,39 +99,10 @@ def get_neighbors(x, y):
 # ==========================================
 
 def run_algorithm(algo_type, grid, start, target):
-    pq = []
-    g_score = {start: 0}
-    explored = 0
-
     if algo_type == "A*":
-        heapq.heappush(pq, (heuristic(start, target), start))
+        return astar(grid, start, target, get_neighbors, heuristic)
     else:
-        heapq.heappush(pq, (0, start))
-
-    while pq:
-        current_cost, u = heapq.heappop(pq)
-        explored += 1
-
-        if u == target:
-            return g_score[u], explored
-
-        for nx, ny, move_cost in get_neighbors(u[0], u[1]):
-            tile = grid[ny][nx]
-            if tile in [2, 3, 4] and (nx, ny) != target:
-                continue
-
-            penalty = 50 if tile == 1 else 0
-            tentative_g = g_score[u] + move_cost + penalty
-
-            if (nx, ny) not in g_score or tentative_g < g_score[(nx, ny)]:
-                g_score[(nx, ny)] = tentative_g
-                if algo_type == "A*":
-                    f_score = tentative_g + heuristic((nx, ny), target)
-                    heapq.heappush(pq, (f_score, (nx, ny)))
-                else:
-                    heapq.heappush(pq, (tentative_g, (nx, ny)))
-
-    return 0, explored
+        return dijkstra(grid, start, target, get_neighbors)
 
 # ==========================================
 # 4. ENGINE SEQUENTIAL PATHFINDING
